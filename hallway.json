@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-03T15:53Z",
+ "generated": "2026-12-04T21:29Z",
  "default_lens": "nagomi",
  "window_days": 90,
  "reply_window_days": 14,
  "last_run": {
-  "new": 17,
+  "new": 10,
   "by_source": {
-   "Mastodon": 17
+   "Mastodon": 9,
+   "Press": 1
   }
  },
  "rooms_norms": {
@@ -97,83 +98,28 @@
    },
    "topics": [
     {
-     "key": "prioritization",
-     "label": "Too many findings to prioritize",
-     "fit": 3,
-     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
-     "who": "Sales engineer",
-     "total": 286,
-     "recent": 126,
-     "prior": 47,
-     "change": 168,
-     "weekly": [
-      0,
-      0,
-      0,
-      5,
-      50,
-      24,
-      15,
-      19,
-      29,
-      57,
-      35,
-      52
-     ],
-     "open": 26,
-     "open_examples": [
-      {
-       "title": "Patch check: CVE-2025-59287 (Microsoft Windows) has an EPSS of 100.0%, higher than 100.0% ",
-       "url": "https://infosec.exchange/@exploitedthisweek/117716406825175918",
-       "room": "infosec.exchange",
-       "date": "2026-12-02",
-       "replies": 0
-      },
-      {
-       "title": "298 bugs got a 'yes, attackers used this' stamp this year, up 35% on the same stretch last",
-       "url": "https://mastodon.social/@ping_praneeth/117705877446985711",
-       "room": "mastodon.social",
-       "date": "2026-11-30",
-       "replies": 1
-      },
-      {
-       "title": "Récap cyber de la semaine : Drupal attaqué en 24 h, Mitel pris avant le patch, 15 failles ",
-       "url": "https://infosec.exchange/@lelabtechnique/117695396041787067",
-       "room": "infosec.exchange",
-       "date": "2026-11-28",
-       "replies": 0
-      }
-     ],
-     "rooms": [
-      "mastodon.social",
-      "infosec.exchange",
-      "mastox.eu"
-     ],
-     "score": 104.6
-    },
-    {
      "key": "remediation",
      "label": "Getting fixes owned and done",
      "fit": 3,
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "who": "Sales engineer",
-     "total": 290,
-     "recent": 84,
-     "prior": 67,
-     "change": 25,
+     "total": 295,
+     "recent": 89,
+     "prior": 66,
+     "change": 35,
      "weekly": [
       1,
       0,
       0,
-      4,
+      8,
+      56,
+      34,
+      21,
+      22,
       53,
-      35,
-      24,
-      23,
-      47,
-      19,
-      28,
-      56
+      12,
+      36,
+      52
      ],
      "open": 48,
      "open_examples": [
@@ -204,7 +150,62 @@
       "mastodon.social",
       "Hacker News"
      ],
-     "score": 102.7
+     "score": 105.2
+    },
+    {
+     "key": "prioritization",
+     "label": "Too many findings to prioritize",
+     "fit": 3,
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "who": "Sales engineer",
+     "total": 291,
+     "recent": 92,
+     "prior": 86,
+     "change": 7,
+     "weekly": [
+      0,
+      0,
+      0,
+      9,
+      52,
+      20,
+      16,
+      19,
+      31,
+      64,
+      33,
+      47
+     ],
+     "open": 26,
+     "open_examples": [
+      {
+       "title": "Patch check: CVE-2025-59287 (Microsoft Windows) has an EPSS of 100.0%, higher than 100.0% ",
+       "url": "https://infosec.exchange/@exploitedthisweek/117716406825175918",
+       "room": "infosec.exchange",
+       "date": "2026-12-02",
+       "replies": 0
+      },
+      {
+       "title": "298 bugs got a 'yes, attackers used this' stamp this year, up 35% on the same stretch last",
+       "url": "https://mastodon.social/@ping_praneeth/117705877446985711",
+       "room": "mastodon.social",
+       "date": "2026-11-30",
+       "replies": 1
+      },
+      {
+       "title": "Récap cyber de la semaine : Drupal attaqué en 24 h, Mitel pris avant le patch, 15 failles ",
+       "url": "https://infosec.exchange/@lelabtechnique/117695396041787067",
+       "room": "infosec.exchange",
+       "date": "2026-11-28",
+       "replies": 0
+      }
+     ],
+     "rooms": [
+      "mastodon.social",
+      "infosec.exchange",
+      "mastox.eu"
+     ],
+     "score": 65.3
     },
     {
      "key": "compliance",
@@ -221,8 +222,8 @@
       0,
       0,
       0,
-      3,
-      3,
+      4,
+      2,
       1,
       0,
       1,
@@ -267,8 +268,8 @@
       0,
       1,
       0,
-      0,
       1,
+      0,
       1
      ],
      "open": 0,
@@ -295,9 +296,9 @@
       0,
       0,
       0,
-      0,
       1,
-      2,
+      1,
+      1,
       0,
       1,
       0,
@@ -329,12 +330,12 @@
       1,
       0,
       2,
-      0,
-      2,
+      1,
+      1,
       3,
-      2,
+      3,
       1,
-      1,
+      0,
       0
      ],
      "open": 1,
@@ -361,21 +362,21 @@
      "angle": "",
      "who": "",
      "total": 22,
-     "recent": 7,
-     "prior": 7,
-     "change": 0,
+     "recent": 5,
+     "prior": 8,
+     "change": -38,
      "weekly": [
       0,
       0,
       1,
-      0,
-      2,
+      1,
+      1,
       3,
-      0,
+      1,
       3,
+      1,
+      8,
       2,
-      6,
-      4,
       1
      ],
      "open": 4,
@@ -415,10 +416,10 @@
      "fit": 2,
      "angle": "Get more out of the tools you already own before adding another.",
      "who": "Founder",
-     "total": 1,
-     "recent": 0,
+     "total": 2,
+     "recent": 1,
      "prior": 0,
-     "change": 0,
+     "change": 100,
      "weekly": [
       0,
       0,
@@ -431,14 +432,14 @@
       0,
       0,
       0,
-      0
+      1
      ],
      "open": 0,
      "open_examples": [],
      "rooms": [
       "infosec.exchange"
      ],
-     "score": 2.0
+     "score": 6.3
     },
     {
      "key": "staffing",
@@ -460,8 +461,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0
      ],
      "open": 0,
@@ -484,13 +485,13 @@
      "who": "Research team posts findings.",
      "norms": "Research and findings travel. Product posts don't.",
      "url": "https://infosec.exchange/",
-     "score": 19.5,
+     "score": 19.6,
      "why": [
       "+4 audience fit (2 of 3)",
-      "+14.5 149 relevant conversations there",
+      "+14.6 155 relevant conversations there",
       "+1 easy to join"
      ],
-     "hosted": 149,
+     "hosted": 155,
      "mentions": 0,
      "evidence": []
     },
@@ -1019,7 +1020,15 @@
     },
     {
      "phrase": "infosec cybersecurity",
-     "count": 58
+     "count": 61
+    },
+    {
+     "phrase": "patch guide",
+     "count": 48
+    },
+    {
+     "phrase": "guide https ruinmyweekend",
+     "count": 48
     },
     {
      "phrase": "product splunk",
@@ -1030,47 +1039,43 @@
      "count": 48
     },
     {
-     "phrase": "patch guide",
-     "count": 45
-    },
-    {
-     "phrase": "guide https ruinmyweekend",
-     "count": 45
-    },
-    {
      "phrase": "cybersecurity cve",
-     "count": 41
+     "count": 44
     },
     {
      "phrase": "threatintel blueteam",
-     "count": 41
+     "count": 44
     },
     {
      "phrase": "splunk updated",
      "count": 39
     },
     {
-     "phrase": "patch tuesday",
+     "phrase": "epss surge",
      "count": 36
     },
     {
-     "phrase": "epss surge",
-     "count": 33
-    },
-    {
      "phrase": "ruinmyweekend com cve",
-     "count": 33
+     "count": 36
     },
     {
      "phrase": "exploit probability",
-     "count": 32
+     "count": 35
     },
     {
      "phrase": "probability jumped",
-     "count": 32
+     "count": 35
     },
     {
      "phrase": "since patch",
+     "count": 35
+    },
+    {
+     "phrase": "patch tuesday",
+     "count": 35
+    },
+    {
+     "phrase": "cvss exploit",
      "count": 32
     },
     {
@@ -1086,53 +1091,49 @@
      "count": 32
     },
     {
-     "phrase": "versions below user",
+     "phrase": "blueteam devops",
      "count": 31
     },
     {
-     "phrase": "cvss exploit",
-     "count": 29
-    },
-    {
-     "phrase": "blueteam devops",
-     "count": 29
+     "phrase": "versions below user",
+     "count": 31
     },
     {
      "phrase": "cisa kev",
      "count": 27
     },
     {
-     "phrase": "cve infosec",
-     "count": 25
+     "phrase": "patch today",
+     "count": 24
     }
    ],
    "quotes": {
-    "remediation": [
-     {
-      "text": "🔴 CVE-2026-143966 - Critical (9.8) Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route.",
-      "url": "https://mastodon.social/@thehackerwire/117722989470451049",
-      "room": "mastodon.social",
-      "date": "2026-12-03"
-     },
-     {
-      "text": "thehackerwire.com/vulnerabilit y/CVE-2026-143966/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
-      "url": "https://mastodon.social/@thehackerwire/117722989470451049",
-      "room": "mastodon.social",
-      "date": "2026-12-03"
-     }
-    ],
     "prioritization": [
      {
-      "text": "🚨 EUVD-2026-143363 📊 Score: 9.3/10 (CVSS v3.1) 📦 Product: Nik Voice Ticketing AI 🏢 Vendor: Nik Neural AI Inc.",
-      "url": "https://mastodon.social/@EUVD_Bot/117722980732297646",
-      "room": "mastodon.social",
-      "date": "2026-12-03"
+      "text": "🔴 Patch today: CVE-2026-60004: Gitea Gitea EPSS surge (+75pp) EPSS 99% (+75pp) · CVSS 9.8 · Exploit probability jumped to 99% (+75pp since 2026-11-21).",
+      "url": "https://infosec.exchange/@ruinmyweekend/117725536212213296",
+      "room": "infosec.exchange",
+      "date": "2026-12-04"
      },
      {
-      "text": "🔴 Patch today: CVE-2026-56290: Joomlack Page Builder EPSS surge (+54pp) EPSS 85% (+54pp) · CVSS 10.0 · Exploit probability jumped to 85% (+54pp since 2026-11-21).",
-      "url": "https://infosec.exchange/@ruinmyweekend/117719873898029689",
+      "text": "🔴 Patch today: CVE-2026-58644: Microsoft SharePoint EPSS surge (+45pp) EPSS 61% (+45pp) · CVSS 9.8 · Exploit probability jumped to 61% (+45pp since 2026-11-21).",
+      "url": "https://infosec.exchange/@ruinmyweekend/117725477202849375",
       "room": "infosec.exchange",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
+     }
+    ],
+    "remediation": [
+     {
+      "text": "A BIG-IP hardening checklist for 2026: management access, port lockdown, Appliance mode, logging that survives a compromise, and HA patching with a rollback you have tested.",
+      "url": "https://infosec.exchange/@errorbudget/117726364115198040",
+      "room": "infosec.exchange",
+      "date": "2026-12-04"
+     },
+     {
+      "text": "Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -60004/ # InfoSec # CyberSecurity # CVE # Gitea # ThreatIntel # BlueTeam # DevOps",
+      "url": "https://infosec.exchange/@ruinmyweekend/117725536212213296",
+      "room": "infosec.exchange",
+      "date": "2026-12-04"
      }
     ],
     "compliance": [
@@ -1229,7 +1230,7 @@
     ]
    },
    "brief": {},
-   "count": 406
+   "count": 413
   },
   "ocean": {
    "company": {
@@ -1293,60 +1294,6 @@
    },
    "topics": [
     {
-     "key": "bec",
-     "label": "BEC and payment fraud",
-     "fit": 3,
-     "angle": "BEC has no malicious link or file to catch. Judge intent: who is asking for money or credentials, and does it fit how this sender normally behaves?",
-     "who": "Sales engineer",
-     "total": 22,
-     "recent": 6,
-     "prior": 2,
-     "change": 200,
-     "weekly": [
-      0,
-      0,
-      0,
-      0,
-      7,
-      5,
-      1,
-      1,
-      1,
-      3,
-      3,
-      1
-     ],
-     "open": 11,
-     "open_examples": [
-      {
-       "title": "New episode of Manage and Secure 🎧 Business email compromise still costs small firms aroun",
-       "url": "https://mastodon.social/@managedandsecured/117689036025886381",
-       "room": "mastodon.social",
-       "date": "2026-11-27",
-       "replies": 0
-      },
-      {
-       "title": "A fake invoice sent from your own email address, with someone else's bank details. Possibl",
-       "url": "https://mastodon.social/@attackscout/117653375551081049",
-       "room": "mastodon.social",
-       "date": "2026-11-21",
-       "replies": 0
-      },
-      {
-       "title": "Is this email really from who you think? One letter in a domain can cost lakhs. • yourbusi",
-       "url": "https://mastodon.social/@NexonEnterprise/117507221454492076",
-       "room": "mastodon.social",
-       "date": "2026-10-26",
-       "replies": 0
-      }
-     ],
-     "rooms": [
-      "mastodon.social",
-      "infosec.exchange"
-     ],
-     "score": 57.2
-    },
-    {
      "key": "trusted_senders",
      "label": "Compromised vendors and trusted senders",
      "fit": 3,
@@ -1360,10 +1307,10 @@
       0,
       0,
       0,
+      1,
       0,
-      1,
-      1,
-      1,
+      2,
+      0,
       1,
       2,
       1,
@@ -1402,6 +1349,60 @@
      "score": 34.8
     },
     {
+     "key": "bec",
+     "label": "BEC and payment fraud",
+     "fit": 3,
+     "angle": "BEC has no malicious link or file to catch. Judge intent: who is asking for money or credentials, and does it fit how this sender normally behaves?",
+     "who": "Sales engineer",
+     "total": 22,
+     "recent": 4,
+     "prior": 4,
+     "change": 0,
+     "weekly": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      5,
+      1,
+      1,
+      1,
+      4,
+      3,
+      0
+     ],
+     "open": 11,
+     "open_examples": [
+      {
+       "title": "New episode of Manage and Secure 🎧 Business email compromise still costs small firms aroun",
+       "url": "https://mastodon.social/@managedandsecured/117689036025886381",
+       "room": "mastodon.social",
+       "date": "2026-11-27",
+       "replies": 0
+      },
+      {
+       "title": "A fake invoice sent from your own email address, with someone else's bank details. Possibl",
+       "url": "https://mastodon.social/@attackscout/117653375551081049",
+       "room": "mastodon.social",
+       "date": "2026-11-21",
+       "replies": 0
+      },
+      {
+       "title": "Is this email really from who you think? One letter in a domain can cost lakhs. • yourbusi",
+       "url": "https://mastodon.social/@NexonEnterprise/117507221454492076",
+       "room": "mastodon.social",
+       "date": "2026-10-26",
+       "replies": 0
+      }
+     ],
+     "rooms": [
+      "mastodon.social",
+      "infosec.exchange"
+     ],
+     "score": 30.1
+    },
+    {
      "key": "seg",
      "label": "Replacing or adding to the email gateway",
      "fit": 3,
@@ -1421,9 +1422,9 @@
       0,
       3,
       0,
-      0,
+      1,
       2,
-      1
+      0
      ],
      "open": 4,
      "open_examples": [
@@ -1477,8 +1478,8 @@
       3,
       1,
       0,
-      2,
-      3
+      3,
+      2
      ],
      "open": 3,
      "open_examples": [
@@ -1517,45 +1518,45 @@
      "fit": 1,
      "angle": "",
      "who": "",
-     "total": 57,
-     "recent": 12,
-     "prior": 24,
-     "change": -50,
+     "total": 60,
+     "recent": 14,
+     "prior": 23,
+     "change": -39,
      "weekly": [
       0,
       0,
       0,
-      3,
-      4,
       5,
+      2,
+      6,
       4,
       7,
-      14,
-      9,
-      6,
-      5
+      13,
+      10,
+      5,
+      8
      ],
-     "open": 28,
+     "open": 31,
      "open_examples": [
+      {
+       "title": "BIMI, in the order it actually works: 1. DMARC at p=quarantine or p=reject (p=none: no log",
+       "url": "https://mastodon.social/@meysam81/117728398623370553",
+       "room": "mastodon.social",
+       "date": "2026-12-04",
+       "replies": 0
+      },
+      {
+       "title": "The NSA's 2 Dec advisory on moving to post-quantum crypto starts with an inventory, and fl",
+       "url": "https://mastodon.social/@meysam81/117726983050217593",
+       "room": "mastodon.social",
+       "date": "2026-12-04",
+       "replies": 0
+      },
       {
        "title": "Typos are no longer a phishing tell: AI lures and lookalike domains pass SPF, DKIM and DMA",
        "url": "https://mastodon.social/@threadlinqs/117723029838342471",
        "room": "mastodon.social",
        "date": "2026-12-03",
-       "replies": 0
-      },
-      {
-       "title": "FAQ: DKIM passes, DMARC fails? DMARC needs the DKIM d= domain to align with your From doma",
-       "url": "https://mastodon.social/@meysam81/117717073968268796",
-       "room": "mastodon.social",
-       "date": "2026-12-02",
-       "replies": 0
-      },
-      {
-       "title": "Phishing now arrives from DocuSign and QuickBooks themselves - SPF, DKIM and DMARC all pas",
-       "url": "https://mastodon.social/@threadlinqs/117668141504180047",
-       "room": "mastodon.social",
-       "date": "2026-11-23",
        "replies": 0
       }
      ],
@@ -1564,7 +1565,7 @@
       "infosec.exchange",
       "Hacker News"
      ],
-     "score": 19.9
+     "score": 21.4
     },
     {
      "key": "ai_phishing",
@@ -2247,51 +2248,51 @@
    "phrases": [
     {
      "phrase": "source mastodon",
-     "count": 24
+     "count": 27
     },
     {
      "phrase": "utm source",
-     "count": 23
+     "count": 26
     },
     {
      "phrase": "mastodon utm",
-     "count": 20
+     "count": 23
     },
     {
      "phrase": "utm medium",
+     "count": 23
+    },
+    {
+     "phrase": "social utm",
+     "count": 20
+    },
+    {
+     "phrase": "utm campaign",
      "count": 20
     },
     {
      "phrase": "dmarc emailsecurity",
+     "count": 20
+    },
+    {
+     "phrase": "medium social",
      "count": 19
     },
     {
      "phrase": "spf dkim",
-     "count": 18
+     "count": 19
     },
     {
-     "phrase": "social utm",
-     "count": 17
-    },
-    {
-     "phrase": "utm campaign",
-     "count": 17
-    },
-    {
-     "phrase": "medium social",
-     "count": 16
+     "phrase": "utm content",
+     "count": 13
     },
     {
      "phrase": "dkim and dmarc",
      "count": 11
     },
     {
-     "phrase": "utm content",
-     "count": 11
-    },
-    {
      "phrase": "dkim dmarc",
-     "count": 7
+     "count": 8
     },
     {
      "phrase": "emailsecurity sysadmin",
@@ -2330,6 +2331,10 @@
      "count": 6
     },
     {
+     "phrase": "emailsecurity infosec",
+     "count": 5
+    },
+    {
      "phrase": "pulse link",
      "count": 5
     },
@@ -2360,13 +2365,23 @@
     {
      "phrase": "spf dmarc",
      "count": 5
-    },
-    {
-     "phrase": "rejecting email",
-     "count": 5
     }
    ],
    "quotes": {
+    "authentication": [
+     {
+      "text": "DMARC at p=quarantine or p=reject (p=none: no logo) 2.",
+      "url": "https://mastodon.social/@meysam81/117728398623370553",
+      "room": "mastodon.social",
+      "date": "2026-12-04"
+     },
+     {
+      "text": "https:// dmarcguard.io/learn/bimi/?utm_ source=mastodon&utm_medium=social&utm_campaign=social-2026-w49&utm_content=1204-us-bimi-prereqs # BIMI # DMARC # EmailSecurity # Email",
+      "url": "https://mastodon.social/@meysam81/117728398623370553",
+      "room": "mastodon.social",
+      "date": "2026-12-04"
+     }
+    ],
     "trusted_senders": [
      {
       "text": "Typos are no longer a phishing tell: AI lures and lookalike domains pass SPF, DKIM and DMARC.",
@@ -2378,20 +2393,6 @@
       "text": "The platform delivers either credential phishing pages targeting banks, Microsoft 365, Google, QuickBooks, and DocuSign, or installers for legitimate remote-access tools like ScreenConnect that connect to attacker-controlled instances.",
       "url": "https://social.raytec.co/@techbot/117716156931418442",
       "room": "social.raytec.co",
-      "date": "2026-12-02"
-     }
-    ],
-    "authentication": [
-     {
-      "text": "DMARC needs the DKIM d= domain to align with your From domain.",
-      "url": "https://mastodon.social/@meysam81/117717073968268796",
-      "room": "mastodon.social",
-      "date": "2026-12-02"
-     },
-     {
-      "text": "A service signing as d=sendgrid.net passes DKIM, fails DMARC.",
-      "url": "https://mastodon.social/@meysam81/117717073968268796",
-      "room": "mastodon.social",
       "date": "2026-12-02"
      }
     ],
@@ -2489,10 +2490,321 @@
     ]
    },
    "brief": {},
-   "count": 106
+   "count": 109
   }
  },
  "conversations": [
+  {
+   "id": "f5b15042298f",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "CVE-2026-87887: Acronis Backup for cPanel & WHM and Plesk leaks sensitive data without login. Exploited and in CISA KEV. Update to 1.9.3.1031 or 1.8.12.659 and review protection plans. https:// errorbudget.io/fixes/cve-2026- 87887-acronis-backup-cpanel-plesk-info-disclosure # infosec # blueteam # sysadmin",
+   "url": "https://infosec.exchange/@errorbudget/117728722880872134",
+   "date": "2026-12-04",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "kev"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "ada0f2177d80",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "A BIG-IP hardening checklist for 2026: management access, port lockdown, Appliance mode, logging that survives a compromise, and HA patching with a rollback you have tested. https:// errorbudget.io/articles/f5-big -ip-hardening-checklist # infosec # blueteam # sysadmin",
+   "url": "https://infosec.exchange/@errorbudget/117726364115198040",
+   "date": "2026-12-04",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch",
+      "patching"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "b32c8b3339f8",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-60004: Gitea Gitea EPSS surge (+75pp) EPSS 99% (+75pp) · CVSS 9.8 · Exploit probability jumped to 99% (+75pp since 2026-11-21). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -60004/ # InfoSec # CyberSecurity # CVE # Gitea # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117725536212213296",
+   "date": "2026-12-04",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "1253f25694a1",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-58644: Microsoft SharePoint EPSS surge (+45pp) EPSS 61% (+45pp) · CVSS 9.8 · Exploit probability jumped to 61% (+45pp since 2026-11-21). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -58644/ # InfoSec # CyberSecurity # CVE # SharePoint # Microsoft # ThreatIntel # BlueTeam",
+   "url": "https://infosec.exchange/@ruinmyweekend/117725477202849375",
+   "date": "2026-12-04",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "af31c59e41c4",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-55255: Langflow Langflow EPSS surge (+68pp) EPSS 69% (+68pp) · CVSS 8.4 · Exploit probability jumped to 69% (+68pp since 2026-11-21). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -55255/ # InfoSec # CyberSecurity # CVE # Langflow # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117725418247054562",
+   "date": "2026-12-04",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "50df888ca5eb",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "BIMI, in the order it actually works: 1. DMARC at p=quarantine or p=reject (p=none: no logo) 2. TXT record at default._bimi with an SVG Tiny PS logo 3. A mark certificate where the provider wants one: Gmail needs a VMC or CMC; Yahoo and Fastmail need none Skip step 1 and steps 2 and 3 don't matter. https:// dmarcguard.io/learn/bimi/?utm_ source=mastodon&utm_medium=social&utm_campaign=social-2026-w49&utm_content=1204-us-bimi-prereqs # BIMI # DMARC # EmailSecurity # Email",
+   "url": "https://mastodon.social/@meysam81/117728398623370553",
+   "date": "2026-12-04",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "authentication"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "dmarc",
+      "p=reject"
+     ],
+     "score": 6,
+     "why": [
+      "+1 listen-only topic: DMARC, SPF and DKIM setup",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "",
+     "angle": "",
+     "topic": "authentication"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "f0803520707f",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "The NSA's 2 Dec advisory on moving to post-quantum crypto starts with an inventory, and flags EdDSA among the algorithms to note. For email that means DKIM. Per selector, I'd note: key type (rsa or ed25519), size, and who can rotate it. DKIM has no post-quantum option yet. https:// dmarcguard.io/tools/dkim-check er/?utm_source=mastodon&utm_medium=social&utm_campaign=social-2026-w49&utm_content=1204-eu-dkim-inventory # DKIM # PostQuantum # EmailSecurity # InfoSec",
+   "url": "https://mastodon.social/@meysam81/117726983050217593",
+   "date": "2026-12-04",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "authentication"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "dkim",
+      "dmarc"
+     ],
+     "score": 6,
+     "why": [
+      "+1 listen-only topic: DMARC, SPF and DKIM setup",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "",
+     "angle": "",
+     "topic": "authentication"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "9edd0bc3560a",
+   "source": "Press",
+   "room": "KnowBe4 Blog",
+   "title": "From Tool Sprawl to Autonomous Resilience: A CISO Blueprint for Securing the Human and AI Workforce",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZ1hLbkhuczQ5RHRlX3dLMlBkdkpxS0lMNzVMQnFXWnpHMkV6VEZ1RHpreFljZ3hVRmVmd1QwVnc5S3NaamVsaW5mTTRld01LZEtxU2tQXzgzOFFwUnB2TFlMNnNYNlVpVTJjVV9Nbm9hemJTZmc?oc=5",
+   "date": "2026-12-04",
+   "kind": "article",
+   "replies": null,
+   "found": "2026-12-04",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "sprawl"
+     ],
+     "personas": [
+      "leader"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "tool sprawl"
+     ],
+     "score": 10,
+     "why": [
+      "+4 adjacent topic: Tool sprawl and consolidation",
+      "+3 buyer: Security leader",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "Founder",
+     "angle": "Get more out of the tools you already own before adding another.",
+     "topic": "sprawl"
+    }
+   },
+   "rooms": []
+  },
   {
    "id": "9a7f951c2c0e",
    "source": "Mastodon",
@@ -3075,6 +3387,83 @@
    "rooms": []
   },
   {
+   "id": "9d4921fd9696",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "CVE-2026-136858: anyone who can reach a TeamCity On-Premises server can take over a build agent and its secrets. CVSS 9.1, not exploited yet. Upgrade or install the patch plugin. https:// errorbudget.io/fixes/cve-2026- 136858-teamcity-agent-registration-auth-bypass # infosec # devsecops # blueteam",
+   "url": "https://infosec.exchange/@errorbudget/117723218381632697",
+   "date": "2026-12-03",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "1ccac4d908ee",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "Your website and email both depend on one domain. Keeping it trusted is a routine, not a one-time setup. CertPing takes a domain through five steps: claim it, prove it (HTTPS, SPF, DKIM, DMARC), watch new registrations daily for look-alikes, act on what's found, and renew with reminders 30 and 7 days ahead. Free check, no account: https://www. certping.com/tools/?utm_source =mastodon&utm_medium=social&utm_campaign=cp-058 # SmallBusiness # DomainSecurity # EmailSecurity",
+   "url": "https://mastodon.social/@certping/117723229760919562",
+   "date": "2026-12-03",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-04",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "authentication"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "dkim",
+      "dmarc",
+      "spf"
+     ],
+     "score": 6,
+     "why": [
+      "+1 listen-only topic: DMARC, SPF and DKIM setup",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "",
+     "angle": "",
+     "topic": "authentication"
+    }
+   },
+   "rooms": []
+  },
+  {
    "id": "9a7951086a62",
    "source": "Hacker News",
    "room": "Hacker News",
@@ -3612,10 +4001,10 @@
       "cvss",
       "ticket"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3651,10 +4040,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3690,10 +4079,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3729,10 +4118,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3768,10 +4157,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3809,13 +4198,13 @@
       "epss",
       "patch"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: IT & infrastructure",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -3848,10 +4237,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3886,10 +4275,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3923,10 +4312,10 @@
       "patch",
       "patching"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Getting fixes owned and done",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3961,10 +4350,10 @@
       "cvss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3999,12 +4388,12 @@
      "evidence": [
       "patch"
      ],
-     "score": 14,
+     "score": 12,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+3 buyer: Security leader",
       "+2 asking for help",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "listen",
      "who": "Sales engineer",
@@ -5368,11 +5757,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -5410,11 +5798,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -5450,12 +5837,11 @@
       "epss",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -5489,12 +5875,11 @@
       "epss",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -5529,11 +5914,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -5571,11 +5955,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -5613,11 +5996,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -5652,12 +6034,11 @@
       "cvss",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -5692,10 +6073,9 @@
       "dmarc",
       "spf"
      ],
-     "score": 5,
+     "score": 4,
      "why": [
-      "+4 adjacent topic: Security awareness and phishing tests",
-      "+1 posted this week"
+      "+4 adjacent topic: Security awareness and phishing tests"
      ],
      "band": "listen",
      "who": "Content team",
@@ -7447,7 +7827,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7485,7 +7865,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7523,7 +7903,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7561,7 +7941,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7599,7 +7979,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7637,7 +8017,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7675,7 +8055,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7713,7 +8093,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7751,7 +8131,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7789,7 +8169,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7827,7 +8207,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7865,7 +8245,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7903,7 +8283,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7941,7 +8321,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7979,7 +8359,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8017,7 +8397,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8055,7 +8435,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8093,7 +8473,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8131,7 +8511,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8169,7 +8549,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8207,7 +8587,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8245,7 +8625,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8283,7 +8663,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8321,7 +8701,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8359,7 +8739,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8397,7 +8777,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8435,7 +8815,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8473,7 +8853,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8511,7 +8891,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8549,7 +8929,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8587,7 +8967,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8625,7 +9005,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8663,7 +9043,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8701,7 +9081,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8739,7 +9119,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8777,7 +9157,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8815,7 +9195,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8853,7 +9233,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -8891,7 +9271,7 @@
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: Security engineer & SecOps"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
