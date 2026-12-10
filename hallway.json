@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-09T00:07Z",
+ "generated": "2026-12-10T04:11Z",
  "default_lens": "nagomi",
  "window_days": 90,
  "reply_window_days": 14,
  "last_run": {
-  "new": 23,
+  "new": 31,
   "by_source": {
-   "Mastodon": 23
+   "Hacker News": 2,
+   "Mastodon": 29
   }
  },
  "rooms_norms": {
@@ -102,43 +103,43 @@
      "fit": 3,
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "who": "Sales engineer",
-     "total": 343,
-     "recent": 120,
-     "prior": 60,
-     "change": 100,
+     "total": 367,
+     "recent": 141,
+     "prior": 44,
+     "change": 220,
      "weekly": [
       0,
       0,
-      3,
-      51,
-      32,
-      29,
-      23,
-      43,
+      4,
+      53,
+      35,
       24,
-      20,
-      51,
-      66
+      23,
+      47,
+      19,
+      28,
+      57,
+      76
      ],
-     "open": 52,
+     "open": 54,
      "open_examples": [
+      {
+       "title": "Okay, I give up for the day. The Windows \"Patch Tuesday\" security update installed just fi",
+       "url": "https://social.vivaldi.net/@albert65/117753638377524309",
+       "room": "social.vivaldi.net",
+       "date": "2026-12-09",
+       "replies": 0
+      },
+      {
+       "title": "Microsoft's NemesIIS ASP.NET flaw (CVE-2026-142748) drew exploitation attempts within hour",
+       "url": "https://mastodon.social/@itsalreadywhen/117757059396383974",
+       "room": "mastodon.social",
+       "date": "2026-12-09",
+       "replies": 0
+      },
       {
        "title": "Tigera patched a critical CVSS 9.4 Calico container escape vulnerability (CVE-2026-129109)",
        "url": "https://infosec.exchange/@DailyCyberSecurity/117748280348559664",
-       "room": "infosec.exchange",
-       "date": "2026-12-08",
-       "replies": 0
-      },
-      {
-       "title": "Microsoft fixed two CVSS 9.8 SharePoint Server RCE flaws, CVE-2026-130196 and CVE-2026-136",
-       "url": "https://infosec.exchange/@DailyCyberSecurity/117752315573761865",
-       "room": "infosec.exchange",
-       "date": "2026-12-08",
-       "replies": 0
-      },
-      {
-       "title": "The exploited Exchange Server zero-day CVE-2026-145693 stays unpatched after Patch Tuesday",
-       "url": "https://infosec.exchange/@DailyCyberSecurity/117752152012107537",
        "room": "infosec.exchange",
        "date": "2026-12-08",
        "replies": 0
@@ -149,7 +150,7 @@
       "mastodon.social",
       "Hacker News"
      ],
-     "score": 128.6
+     "score": 157.7
     },
     {
      "key": "prioritization",
@@ -157,23 +158,23 @@
      "fit": 3,
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "who": "Sales engineer",
-     "total": 328,
-     "recent": 105,
-     "prior": 94,
-     "change": 12,
+     "total": 345,
+     "recent": 119,
+     "prior": 89,
+     "change": 34,
      "weekly": [
       0,
       0,
-      3,
-      48,
+      5,
+      50,
       24,
-      18,
-      20,
-      24,
-      23,
-      66,
-      49,
-      53
+      15,
+      19,
+      29,
+      57,
+      35,
+      53,
+      58
      ],
      "open": 28,
      "open_examples": [
@@ -204,7 +205,7 @@
       "infosec.exchange",
       "mastox.eu"
      ],
-     "score": 70.1
+     "score": 75.9
     },
     {
      "key": "controls",
@@ -245,23 +246,23 @@
      "fit": 2,
      "angle": "Report exposures closed and risk reduced, not vulnerability counts.",
      "who": "Founder or CISO advisor",
-     "total": 13,
-     "recent": 1,
+     "total": 14,
+     "recent": 2,
      "prior": 3,
-     "change": -67,
+     "change": -33,
      "weekly": [
       0,
       1,
       0,
-      0,
       2,
+      0,
       2,
       3,
-      1,
       2,
       1,
+      1,
       0,
-      1
+      2
      ],
      "open": 1,
      "open_examples": [
@@ -278,7 +279,7 @@
       "infosec.exchange",
       "ieji.de"
      ],
-     "score": 8.6
+     "score": 8.8
     },
     {
      "key": "compliance",
@@ -286,22 +287,22 @@
      "fit": 2,
      "angle": "Directives like BOD 26-04 reward running exposure management as a continuous operation, not a quarterly report.",
      "who": "Content team",
-     "total": 13,
-     "recent": 2,
+     "total": 14,
+     "recent": 3,
      "prior": 3,
-     "change": -33,
+     "change": 0,
      "weekly": [
       0,
       0,
       0,
-      2,
       3,
-      2,
+      3,
+      1,
       0,
       1,
       0,
       3,
-      0,
+      1,
       2
      ],
      "open": 1,
@@ -319,7 +320,7 @@
       "mastodon.social",
       "Hacker News"
      ],
-     "score": 8.6
+     "score": 8.8
     },
     {
      "key": "ai_security",
@@ -338,10 +339,10 @@
       2,
       3,
       0,
+      3,
       2,
-      2,
-      5,
       6,
+      4,
       1,
       0
      ],
@@ -415,8 +416,8 @@
      "who": "Research team",
      "total": 7,
      "recent": 1,
-     "prior": 2,
-     "change": -50,
+     "prior": 1,
+     "change": 0,
      "weekly": [
       0,
       0,
@@ -484,13 +485,13 @@
      "who": "Research team posts findings.",
      "norms": "Research and findings travel. Product posts don't.",
      "url": "https://infosec.exchange/",
-     "score": 20.2,
+     "score": 20.4,
      "why": [
       "+4 audience fit (2 of 3)",
-      "+15.2 193 relevant conversations there",
+      "+15.4 210 relevant conversations there",
       "+1 easy to join"
      ],
-     "hosted": 193,
+     "hosted": 210,
      "mentions": 0,
      "evidence": []
     },
@@ -987,63 +988,83 @@
    "phrases": [
     {
      "phrase": "cybersecurity infosec",
-     "count": 98
+     "count": 96
     },
     {
      "phrase": "infosec cybersecurity",
-     "count": 82
+     "count": 85
     },
     {
      "phrase": "cve vulnerability",
-     "count": 79
-    },
-    {
-     "phrase": "score cvss",
-     "count": 75
-    },
-    {
-     "phrase": "euvd enisa",
-     "count": 75
-    },
-    {
-     "phrase": "enisa europa",
-     "count": 75
-    },
-    {
-     "phrase": "vulnerabi lity",
-     "count": 75
-    },
-    {
-     "phrase": "infosec euvd",
-     "count": 75
-    },
-    {
-     "phrase": "euvd cve",
-     "count": 75
+     "count": 78
     },
     {
      "phrase": "patch guide",
-     "count": 70
+     "count": 74
     },
     {
      "phrase": "guide https ruinmyweekend",
-     "count": 70
+     "count": 74
+    },
+    {
+     "phrase": "score cvss",
+     "count": 74
+    },
+    {
+     "phrase": "euvd enisa",
+     "count": 74
+    },
+    {
+     "phrase": "enisa europa",
+     "count": 74
+    },
+    {
+     "phrase": "vulnerabi lity",
+     "count": 74
+    },
+    {
+     "phrase": "infosec euvd",
+     "count": 74
+    },
+    {
+     "phrase": "euvd cve",
+     "count": 74
     },
     {
      "phrase": "cybersecurity cve",
-     "count": 66
+     "count": 70
     },
     {
      "phrase": "threatintel blueteam",
-     "count": 66
+     "count": 70
     },
     {
      "phrase": "ruinmyweekend com cve",
-     "count": 57
+     "count": 61
+    },
+    {
+     "phrase": "patch tuesday",
+     "count": 54
     },
     {
      "phrase": "blueteam devops",
-     "count": 50
+     "count": 53
+    },
+    {
+     "phrase": "epss surge",
+     "count": 51
+    },
+    {
+     "phrase": "exploit probability",
+     "count": 48
+    },
+    {
+     "phrase": "probability jumped",
+     "count": 48
+    },
+    {
+     "phrase": "since patch",
+     "count": 48
     },
     {
      "phrase": "product splunk",
@@ -1054,27 +1075,19 @@
      "count": 48
     },
     {
-     "phrase": "epss surge",
-     "count": 47
-    },
-    {
-     "phrase": "exploit probability",
-     "count": 45
-    },
-    {
-     "phrase": "probability jumped",
-     "count": 45
-    },
-    {
-     "phrase": "since patch",
-     "count": 45
-    },
-    {
-     "phrase": "patch tuesday",
-     "count": 44
-    },
-    {
      "phrase": "cisa kev",
+     "count": 41
+    },
+    {
+     "phrase": "cvss exploit",
+     "count": 40
+    },
+    {
+     "phrase": "cve cve-2026",
+     "count": 40
+    },
+    {
+     "phrase": "cve-2026 infosec",
      "count": 40
     },
     {
@@ -1082,16 +1095,8 @@
      "count": 39
     },
     {
-     "phrase": "cvss exploit",
-     "count": 37
-    },
-    {
-     "phrase": "cve cve-2026",
-     "count": 36
-    },
-    {
-     "phrase": "cve-2026 infosec",
-     "count": 36
+     "phrase": "patch today",
+     "count": 32
     },
     {
      "phrase": "splunk soar",
@@ -1100,53 +1105,63 @@
     {
      "phrase": "soar vendor",
      "count": 32
-    },
-    {
-     "phrase": "soar versions",
-     "count": 32
     }
    ],
    "quotes": {
     "prioritization": [
      {
+      "text": "🔴 Patch today: CVE-2026-31431: Linux Kernel EPSS surge (+83pp) EPSS 100% (+83pp) · CVSS 7.8 · Exploit probability jumped to 100% (+83pp since 2026-11-25).",
+      "url": "https://infosec.exchange/@ruinmyweekend/117759215162516021",
+      "room": "infosec.exchange",
+      "date": "2026-12-10"
+     },
+     {
       "text": "🔴 Patch today: CVE-2026-64849: MLflow MLflow EPSS surge (+43pp) EPSS 54% (+43pp) · CVSS 9.3 · Exploit probability jumped to 54% (+43pp since 2026-11-24).",
       "url": "https://infosec.exchange/@ruinmyweekend/117753434859182988",
       "room": "infosec.exchange",
       "date": "2026-12-09"
-     },
-     {
-      "text": "CVE-2026-124048: unauthenticated remote code execution in Progress WhatsUp Gold before 26.1.0, CVSS 9.8.",
-      "url": "https://infosec.exchange/@errorbudget/117748269058236463",
-      "room": "infosec.exchange",
-      "date": "2026-12-08"
      }
     ],
     "remediation": [
+     {
+      "text": "Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -31431/ # InfoSec # CyberSecurity # CVE # Linux # ThreatIntel # BlueTeam # DevOps",
+      "url": "https://infosec.exchange/@ruinmyweekend/117759215162516021",
+      "room": "infosec.exchange",
+      "date": "2026-12-10"
+     },
      {
       "text": "Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -64849/ # InfoSec # CyberSecurity # CVE # MLflow # ThreatIntel # BlueTeam # DevOps",
       "url": "https://infosec.exchange/@ruinmyweekend/117753434859182988",
       "room": "infosec.exchange",
       "date": "2026-12-09"
+     }
+    ],
+    "compliance": [
+     {
+      "text": "Administrators should audit Windows OpenSSH deployments, restrict unnecessary SSH e",
+      "url": "https://infosec.exchange/@thecybersecguru/117755492428986505",
+      "room": "infosec.exchange",
+      "date": "2026-12-09"
      },
      {
-      "text": "Tigera patched a critical CVSS 9.4 Calico container escape vulnerability (CVE-2026-129109) caused by a Tigera FlexVolume flaw.",
-      "url": "https://infosec.exchange/@DailyCyberSecurity/117748280348559664",
-      "room": "infosec.exchange",
-      "date": "2026-12-08"
+      "text": "We are hardening our security practices and auditing existing infrastructure based on our learnings.",
+      "url": "https://news.ycombinator.com/item?id=50770897",
+      "room": "Hacker News",
+      "date": "2026-12-05"
      }
     ],
     "board": [
+     {
+      "text": "Picus Security's whitepaper argues that speed of risk reduction matters more than speed of discovery.",
+      "url": "https://infosec.exchange/@Javvad/117756849840455572",
+      "room": "infosec.exchange",
+      "date": "2026-12-09"
+     },
      {
       "text": "Prior to version 3.6.2, Budget Board's OIDC login flow finds and signs into an existing local account purely by matching the email address asserted in the identit...",
       "url": "https://mastodon.social/@EUVD_Bot/117610918265770094",
       "room": "mastodon.social",
       "date": "2026-11-13"
-     },
-     {
-      "text": "November Patch Tuesday is here, and it brings security fixes for SQL Server across the board.",
-      "url": "https://mastodon.social/@VladDBA/117594215522302600",
-      "room": "mastodon.social",
-      "date": "2026-11-10"
      }
     ],
     "controls": [
@@ -1161,20 +1176,6 @@
       "url": "https://infosec.exchange/@Netcraft/117434628213655608",
       "room": "infosec.exchange",
       "date": "2026-10-13"
-     }
-    ],
-    "compliance": [
-     {
-      "text": "We are hardening our security practices and auditing existing infrastructure based on our learnings.",
-      "url": "https://news.ycombinator.com/item?id=50770897",
-      "room": "Hacker News",
-      "date": "2026-12-05"
-     },
-     {
-      "text": "Update to build 1.9.3.1031 or 1.8.12-659 and audit backups.",
-      "url": "https://infosec.exchange/@DailyCyberSecurity/117723047416632831",
-      "room": "infosec.exchange",
-      "date": "2026-12-03"
      }
     ],
     "ai_cves": [
@@ -1229,7 +1230,7 @@
     ]
    },
    "brief": {},
-   "count": 465
+   "count": 492
   },
   "ocean": {
    "company": {
@@ -1300,19 +1301,19 @@
      "who": "Sales engineer",
      "total": 22,
      "recent": 1,
-     "prior": 7,
-     "change": -86,
+     "prior": 6,
+     "change": -83,
      "weekly": [
       0,
       0,
       0,
       7,
-      2,
-      4,
-      1,
-      1,
-      1,
       5,
+      1,
+      1,
+      1,
+      3,
+      3,
       1,
       0
      ],
@@ -1347,6 +1348,116 @@
      "score": 30.1
     },
     {
+     "key": "seg",
+     "label": "Replacing or adding to the email gateway",
+     "fit": 3,
+     "angle": "Run tools side by side on live mail and count what each one misses. Let the results make the case.",
+     "who": "Account executive and sales engineer",
+     "total": 15,
+     "recent": 4,
+     "prior": 2,
+     "change": 100,
+     "weekly": [
+      0,
+      0,
+      0,
+      5,
+      1,
+      0,
+      3,
+      0,
+      0,
+      2,
+      1,
+      3
+     ],
+     "open": 4,
+     "open_examples": [
+      {
+       "title": "N-able says an unauthorised party reached one web server behind its Mail Assure and SpamEx",
+       "url": "https://mastodon.social/@kbytech/117661652077215318",
+       "room": "mastodon.social",
+       "date": "2026-11-22",
+       "replies": 0
+      },
+      {
+       "title": "Why small IT teams get stuck between free VPNs and Netskope or Proofpoint",
+       "url": "https://news.ycombinator.com/item?id=50574466",
+       "room": "Hacker News",
+       "date": "2026-11-20",
+       "replies": 0
+      },
+      {
+       "title": "⚠️ En Romandie, une campagne de « device code phishing » (hameçonnage par code d'appareil)",
+       "url": "https://infosec.exchange/@decio/117557899451752278",
+       "room": "infosec.exchange",
+       "date": "2026-11-04",
+       "replies": 1
+      }
+     ],
+     "rooms": [
+      "infosec.exchange",
+      "Hacker News",
+      "mastodon.social"
+     ],
+     "score": 30.0
+    },
+    {
+     "key": "trusted_senders",
+     "label": "Compromised vendors and trusted senders",
+     "fit": 3,
+     "angle": "Trusted infrastructure is the new attack path. A known sender or a real DocuSign link doesn't make an email safe.",
+     "who": "Research team",
+     "total": 14,
+     "recent": 5,
+     "prior": 3,
+     "change": 67,
+     "weekly": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      5,
+      0
+     ],
+     "open": 5,
+     "open_examples": [
+      {
+       "title": "Typos are no longer a phishing tell: AI lures and lookalike domains pass SPF, DKIM and DMA",
+       "url": "https://mastodon.social/@threadlinqs/117723029838342471",
+       "room": "mastodon.social",
+       "date": "2026-12-03",
+       "replies": 0
+      },
+      {
+       "title": "Phishing now arrives from DocuSign and QuickBooks themselves - SPF, DKIM and DMARC all pas",
+       "url": "https://mastodon.social/@threadlinqs/117668141504180047",
+       "room": "mastodon.social",
+       "date": "2026-11-23",
+       "replies": 0
+      },
+      {
+       "title": "From the KBY archive: a DMARC record with p=reject can sit beside spoofed mail reaching in",
+       "url": "https://mastodon.social/@kbytech/117653739864544272",
+       "room": "mastodon.social",
+       "date": "2026-11-21",
+       "replies": 0
+      }
+     ],
+     "rooms": [
+      "mastodon.social",
+      "social.raytec.co",
+      "infosec.exchange"
+     ],
+     "score": 27.1
+    },
+    {
      "key": "authentication",
      "label": "DMARC, SPF and DKIM setup",
      "fit": 1,
@@ -1354,21 +1465,21 @@
      "who": "",
      "total": 64,
      "recent": 13,
-     "prior": 16,
-     "change": -19,
+     "prior": 15,
+     "change": -13,
      "weekly": [
       0,
       0,
       3,
-      3,
+      4,
       5,
-      5,
-      5,
-      15,
+      4,
+      7,
+      14,
       9,
       6,
-      5,
-      8
+      6,
+      6
      ],
      "open": 34,
      "open_examples": [
@@ -1402,114 +1513,59 @@
      "score": 23.0
     },
     {
-     "key": "trusted_senders",
-     "label": "Compromised vendors and trusted senders",
-     "fit": 3,
-     "angle": "Trusted infrastructure is the new attack path. A known sender or a real DocuSign link doesn't make an email safe.",
+     "key": "account_takeover",
+     "label": "Account takeover and MFA bypass",
+     "fit": 2,
+     "angle": "Email is where most takeovers start. Connect the phishing email to the session it stole.",
      "who": "Research team",
-     "total": 14,
-     "recent": 5,
-     "prior": 4,
-     "change": 25,
+     "total": 13,
+     "recent": 4,
+     "prior": 3,
+     "change": 33,
      "weekly": [
       0,
       0,
       0,
+      0,
+      3,
+      0,
+      3,
       1,
-      1,
-      1,
-      1,
+      0,
       2,
-      1,
-      2,
-      4,
+      3,
       1
-     ],
-     "open": 5,
-     "open_examples": [
-      {
-       "title": "Typos are no longer a phishing tell: AI lures and lookalike domains pass SPF, DKIM and DMA",
-       "url": "https://mastodon.social/@threadlinqs/117723029838342471",
-       "room": "mastodon.social",
-       "date": "2026-12-03",
-       "replies": 0
-      },
-      {
-       "title": "Phishing now arrives from DocuSign and QuickBooks themselves - SPF, DKIM and DMARC all pas",
-       "url": "https://mastodon.social/@threadlinqs/117668141504180047",
-       "room": "mastodon.social",
-       "date": "2026-11-23",
-       "replies": 0
-      },
-      {
-       "title": "From the KBY archive: a DMARC record with p=reject can sit beside spoofed mail reaching in",
-       "url": "https://mastodon.social/@kbytech/117653739864544272",
-       "room": "mastodon.social",
-       "date": "2026-11-21",
-       "replies": 0
-      }
-     ],
-     "rooms": [
-      "mastodon.social",
-      "social.raytec.co",
-      "infosec.exchange"
-     ],
-     "score": 22.2
-    },
-    {
-     "key": "seg",
-     "label": "Replacing or adding to the email gateway",
-     "fit": 3,
-     "angle": "Run tools side by side on live mail and count what each one misses. Let the results make the case.",
-     "who": "Account executive and sales engineer",
-     "total": 12,
-     "recent": 1,
-     "prior": 2,
-     "change": -50,
-     "weekly": [
-      0,
-      0,
-      0,
-      3,
-      3,
-      0,
-      3,
-      0,
-      0,
-      2,
-      1,
-      0
      ],
      "open": 4,
      "open_examples": [
       {
-       "title": "N-able says an unauthorised party reached one web server behind its Mail Assure and SpamEx",
-       "url": "https://mastodon.social/@kbytech/117661652077215318",
+       "title": "A rogue Drupal module turned a victim's own site into a Microsoft 365 AiTM phishing host. ",
+       "url": "https://mastodon.social/@threadlinqs/117757991847701821",
        "room": "mastodon.social",
-       "date": "2026-11-22",
+       "date": "2026-12-09",
        "replies": 0
       },
       {
-       "title": "Why small IT teams get stuck between free VPNs and Netskope or Proofpoint",
-       "url": "https://news.ycombinator.com/item?id=50574466",
-       "room": "Hacker News",
-       "date": "2026-11-20",
-       "replies": 0
-      },
-      {
-       "title": "⚠️ En Romandie, une campagne de « device code phishing » (hameçonnage par code d'appareil)",
-       "url": "https://infosec.exchange/@decio/117557899451752278",
+       "title": "If URL reputation is your control, this is what getting past it looks like. The Hacker New",
+       "url": "https://infosec.exchange/@phishu/117603579366312290",
        "room": "infosec.exchange",
+       "date": "2026-11-12",
+       "replies": 0
+      },
+      {
+       "title": "Green Proxy, a new AiTM phishing kit, relays Microsoft 365 logins live and steals sessions",
+       "url": "https://mastodon.social/@threadlinqs/117558591564875611",
+       "room": "mastodon.social",
        "date": "2026-11-04",
-       "replies": 1
+       "replies": 0
       }
      ],
      "rooms": [
-      "infosec.exchange",
       "mastodon.social",
-      "Hacker News"
+      "infosec.exchange",
+      "social.raytec.co"
      ],
-     "score": 17.1
+     "score": 14.1
     },
     {
      "key": "ai_phishing",
@@ -1526,8 +1582,8 @@
       0,
       0,
       0,
-      0,
       2,
+      0,
       0,
       0,
       0,
@@ -1543,61 +1599,6 @@
       "infosec.exchange"
      ],
      "score": 12.0
-    },
-    {
-     "key": "account_takeover",
-     "label": "Account takeover and MFA bypass",
-     "fit": 2,
-     "angle": "Email is where most takeovers start. Connect the phishing email to the session it stole.",
-     "who": "Research team",
-     "total": 12,
-     "recent": 3,
-     "prior": 3,
-     "change": 0,
-     "weekly": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      3,
-      3,
-      0,
-      1,
-      2,
-      3,
-      0
-     ],
-     "open": 3,
-     "open_examples": [
-      {
-       "title": "If URL reputation is your control, this is what getting past it looks like. The Hacker New",
-       "url": "https://infosec.exchange/@phishu/117603579366312290",
-       "room": "infosec.exchange",
-       "date": "2026-11-12",
-       "replies": 0
-      },
-      {
-       "title": "Green Proxy, a new AiTM phishing kit, relays Microsoft 365 logins live and steals sessions",
-       "url": "https://mastodon.social/@threadlinqs/117558591564875611",
-       "room": "mastodon.social",
-       "date": "2026-11-04",
-       "replies": 0
-      },
-      {
-       "title": "A token replay attack hit 79 organizations, bypassing MFA to set up Microsoft 365 BEC with",
-       "url": "https://infosec.exchange/@DailyCyberSecurity/117485099900600698",
-       "room": "infosec.exchange",
-       "date": "2026-10-22",
-       "replies": 0
-      }
-     ],
-     "rooms": [
-      "mastodon.social",
-      "infosec.exchange",
-      "social.raytec.co"
-     ],
-     "score": 10.4
     },
     {
      "key": "false_positives",
@@ -1657,10 +1658,10 @@
       0,
       2,
       0,
-      0,
       1,
       0,
       1,
+      0,
       0
      ],
      "open": 2,
@@ -1733,8 +1734,8 @@
      "who": "",
      "total": 4,
      "recent": 0,
-     "prior": 1,
-     "change": -100,
+     "prior": 0,
+     "change": 0,
      "weekly": [
       0,
       0,
@@ -1778,13 +1779,13 @@
      "who": "Research team posts findings.",
      "norms": "Research and findings travel. Product posts don't.",
      "url": "https://infosec.exchange/",
-     "score": 16.7,
+     "score": 16.8,
      "why": [
       "+6 audience fit (3 of 3)",
-      "+9.7 28 relevant conversations there",
+      "+9.8 29 relevant conversations there",
       "+1 easy to join"
      ],
-     "hosted": 28,
+     "hosted": 29,
      "mentions": 0,
      "evidence": []
     },
@@ -1797,13 +1798,13 @@
      "who": "Founders and engineers post research and launches.",
      "norms": "Engineers here punish marketing language. Add facts, data or code, and say where you work.",
      "url": "https://news.ycombinator.com/",
-     "score": 10.4,
+     "score": 10.8,
      "why": [
       "+2 audience fit (1 of 3)",
-      "+7.4 11 relevant conversations there, mentioned in 1",
+      "+7.8 13 relevant conversations there, mentioned in 1",
       "+1 easy to join"
      ],
-     "hosted": 11,
+     "hosted": 13,
      "mentions": 1,
      "evidence": [
       {
@@ -2255,11 +2256,11 @@
    "phrases": [
     {
      "phrase": "source mastodon",
-     "count": 25
+     "count": 26
     },
     {
      "phrase": "utm source",
-     "count": 24
+     "count": 25
     },
     {
      "phrase": "mastodon utm",
@@ -2283,11 +2284,11 @@
     },
     {
      "phrase": "dmarc emailsecurity",
-     "count": 17
+     "count": 16
     },
     {
      "phrase": "spf dkim",
-     "count": 16
+     "count": 15
     },
     {
      "phrase": "utm content",
@@ -2314,6 +2315,42 @@
      "count": 6
     },
     {
+     "phrase": "secure email",
+     "count": 5
+    },
+    {
+     "phrase": "detections iocs",
+     "count": 5
+    },
+    {
+     "phrase": "iocs full",
+     "count": 5
+    },
+    {
+     "phrase": "full analysis",
+     "count": 5
+    },
+    {
+     "phrase": "analysis iocs",
+     "count": 5
+    },
+    {
+     "phrase": "intel threadlinqs",
+     "count": 5
+    },
+    {
+     "phrase": "mastodon threatintel",
+     "count": 5
+    },
+    {
+     "phrase": "iocs https intel",
+     "count": 5
+    },
+    {
+     "phrase": "threadlinqs com threat",
+     "count": 5
+    },
+    {
      "phrase": "emailsecurity infosec",
      "count": 5
     },
@@ -2336,45 +2373,37 @@
     {
      "phrase": "campaign social-2026-w45",
      "count": 5
-    },
-    {
-     "phrase": "social-2026-w45 utm",
-     "count": 5
-    },
-    {
-     "phrase": "detections iocs",
-     "count": 4
-    },
-    {
-     "phrase": "iocs full",
-     "count": 4
-    },
-    {
-     "phrase": "full analysis",
-     "count": 4
-    },
-    {
-     "phrase": "analysis iocs",
-     "count": 4
-    },
-    {
-     "phrase": "intel threadlinqs",
-     "count": 4
-    },
-    {
-     "phrase": "mastodon threatintel",
-     "count": 4
-    },
-    {
-     "phrase": "iocs https intel",
-     "count": 4
-    },
-    {
-     "phrase": "threadlinqs com threat",
-     "count": 4
     }
    ],
    "quotes": {
+    "seg": [
+     {
+      "text": "CVE-2026-131530: unauthenticated code injection in the Cisco Secure Email Gateway Anti-Spam engine, exploited and in CISA KEV.",
+      "url": "https://infosec.exchange/@errorbudget/117759005145647960",
+      "room": "infosec.exchange",
+      "date": "2026-12-09"
+     },
+     {
+      "text": "Key leaders include Abnormal Security, Proofpoint, and Mimecast,… https:// en.hacks.gr/ta-10-koryfaia-erg aleia-gia-tin-prostasia-ton-epicheiriseon-apo-apates-meso-email/ # EmailSecurity # FraudDetection # BusinessSecurity # EnterpriseSoftware",
+      "url": "https://mastodon.social/@hacksgr/117687323513136290",
+      "room": "mastodon.social",
+      "date": "2026-11-27"
+     }
+    ],
+    "account_takeover": [
+     {
+      "text": "A rogue Drupal module turned a victim's own site into a Microsoft 365 AiTM phishing host.",
+      "url": "https://mastodon.social/@threadlinqs/117757991847701821",
+      "room": "mastodon.social",
+      "date": "2026-12-09"
+     },
+     {
+      "text": "A new editorial review for 2026 ranks ten leading email fraud protection tools based on criteria like vendor fraud detection, account takeover protection, and response speed.",
+      "url": "https://mastodon.social/@hacksgr/117687323513136290",
+      "room": "mastodon.social",
+      "date": "2026-11-27"
+     }
+    ],
     "authentication": [
      {
       "text": "The UK NCSC suggests protecting non-sending domains first: an SPF record with no senders and a DMARC reject policy.",
@@ -2431,20 +2460,6 @@
       "date": "2026-10-22"
      }
     ],
-    "account_takeover": [
-     {
-      "text": "A new editorial review for 2026 ranks ten leading email fraud protection tools based on criteria like vendor fraud detection, account takeover protection, and response speed.",
-      "url": "https://mastodon.social/@hacksgr/117687323513136290",
-      "room": "mastodon.social",
-      "date": "2026-11-27"
-     },
-     {
-      "text": "A firsthand TechEduCareer investigation into phishing and account takeover.",
-      "url": "https://mastodon.social/@techeducareer/117666528831202991",
-      "room": "mastodon.social",
-      "date": "2026-11-23"
-     }
-    ],
     "bec": [
      {
       "text": "New episode of Manage and Secure 🎧 Business email compromise still costs small firms around $124,000 a hit, and the emails rarely contain anything a filter can catch.",
@@ -2457,20 +2472,6 @@
       "url": "https://mastodon.social/@managedandsecured/117689036025886381",
       "room": "mastodon.social",
       "date": "2026-11-27"
-     }
-    ],
-    "seg": [
-     {
-      "text": "Key leaders include Abnormal Security, Proofpoint, and Mimecast,… https:// en.hacks.gr/ta-10-koryfaia-erg aleia-gia-tin-prostasia-ton-epicheiriseon-apo-apates-meso-email/ # EmailSecurity # FraudDetection # BusinessSecurity # EnterpriseSoftware",
-      "url": "https://mastodon.social/@hacksgr/117687323513136290",
-      "room": "mastodon.social",
-      "date": "2026-11-27"
-     },
-     {
-      "text": "N-able says an unauthorised party reached one web server behind its Mail Assure and SpamExperts hosted email filtering.",
-      "url": "https://mastodon.social/@kbytech/117661652077215318",
-      "room": "mastodon.social",
-      "date": "2026-11-22"
      }
     ],
     "awareness": [
@@ -2503,10 +2504,125 @@
     ]
    },
    "brief": {},
-   "count": 113
+   "count": 117
   }
  },
  "conversations": [
+  {
+   "id": "57df23be7cc8",
+   "source": "Hacker News",
+   "room": "Hacker News",
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "text": "",
+   "url": "https://news.ycombinator.com/item?id=50831338",
+   "date": "2026-12-10",
+   "kind": "thread",
+   "replies": 45,
+   "found": "2026-12-10",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "seg"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "email gateway",
+      "secure email gateway"
+     ],
+     "score": 8,
+     "why": [
+      "+6 core topic: Replacing or adding to the email gateway",
+      "-1 crowded thread (45 replies)",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Account executive and sales engineer",
+     "angle": "Run tools side by side on live mail and count what each one misses. Let the results make the case.",
+     "topic": "seg"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "bd867a0580f8",
+   "source": "Hacker News",
+   "room": "Hacker News",
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "text": "Is this another “oh, we’ll use eval()” case? On email headers. On a security product.",
+   "url": "https://news.ycombinator.com/item?id=50832494",
+   "date": "2026-12-10",
+   "kind": "comment",
+   "replies": null,
+   "found": "2026-12-10",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "seg"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "email gateway",
+      "secure email gateway"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Replacing or adding to the email gateway",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Account executive and sales engineer",
+     "angle": "Run tools side by side on live mail and count what each one misses. Let the results make the case.",
+     "topic": "seg"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "77e0fb0d6467",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-31431: Linux Kernel EPSS surge (+83pp) EPSS 100% (+83pp) · CVSS 7.8 · Exploit probability jumped to 100% (+83pp since 2026-11-25). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -31431/ # InfoSec # CyberSecurity # CVE # Linux # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117759215162516021",
+   "date": "2026-12-10",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
   {
    "id": "48d41ab0d96c",
    "source": "Mastodon",
@@ -2542,6 +2658,1106 @@
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "e4789d408b0c",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "# PatchTuesday 2026-12 Patching experience in my test lab (#homelab). Windows 11 - No issues on any test machines / VMs. My unactivated test VM was forced to upgrade to 26H2. Windows 10 - ESU enabled systems updated normally, including a WinRE update. No updates for non-ESU test VMs. Windows Server 2016 - Normal, Servicing Stack Update (KB5134638). New Servicing Stack every month now, I guess. Windows Server 2019 - Normal, uneventful. Windows Server 2022 - Normal, uneventful. Windows Server 2025 - Normal, uneventful. Note: 1k+ fixes is the new normal now. Windows has multiple solved extrememly high level vulnerabilities. Patch now to solve like 2 named IIS / .NET vulnerabilities and an OpenSSH one that I'm watching.",
+   "url": "https://infosec.exchange/@tw000/117758704024413798",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch",
+      "patching"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "445567a7f5ad",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "On December 8, 2026, Microsoft released security updates for CVE-2026-142748, a remote code execution vulnerability in classic ASP.NET on the .NET Framework, reachable through Internet Information Services (IIS). Microsoft rates it Critical with a CVSS score of 9.8. Per Microsoft, an unauthenticated attacker can send a specially crafted request to an affected ASP.NET application and run code with that application's permissions. # cybersecurity # microsoft # patchtuesday https:// binarydefense.com/resources/bl og/nemesiis-cve-2026-142748-remote-code-execution-in-classic-asp-net-on-iis",
+   "url": "https://infosec.exchange/@trisha_m_clay/117758474914141615",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "bd709d4c9556",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Azure API Management CVE-2026-139934 is listed as exploited in Microsoft's Dec 8 Patch Tuesday. BleepingComputer reports it was used to steal API credentials and secrets. Microsoft fixed the service Nov 19, but that fix doesn't invalidate credentials already exposed. Rotate secrets stored in APIM and the Key Vault secrets it references, then review what those keys can reach. https://www. bleepingcomputer.com/news/micr osoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/ # cybersecurity # Azure # PatchTuesday # CloudSecurity # infosec",
+   "url": "https://infosec.exchange/@praetorian_security/117757217615570771",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "d78989e94d37",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "De Patch Tuesday à Exploit Wednesday, ça n'aura pas traîné… Quelques ressources utiles face aux tentatives d'exploitation déjà observées : -> 🇫🇷 CERT-FR : regex de détection pour les logs IIS. https://www. cert.cyber.gouv.fr/alerte/CERT FR-2026-ALE-020/ -> GreyNoise : suivi de l'activité des scanners. https:// viz.greynoise.io/articles/9a21 fe84-83f8-4a15-a4b1-30baa011bce6 -> Rapid7 : matrice des KB pour vérifier le patching. https://www. rapid7.com/blog/post/etr-nemes iis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/ -> 🇪🇺 CERT-EU : attention également à # IIS2Bleed (CVE-2026-145705). 🤪 https://www. cert.europa.eu/publications/se curity-advisories/2026-024/ # CyberVeille # PatchTuesday # ExploitWednesday",
+   "url": "https://infosec.exchange/@decio/117756649889100682",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "vm_owner",
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch",
+      "patching"
+     ],
+     "score": 12,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+3 buyer: Vuln management owner",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "c8c9663a4cee",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "December 2026 Patch Tuesday: 31 updates, 1,057 CVEs (81 critical), 1 publicly disclosed. What replaces what, per KB: updatebureau.com/patch-tuesday/2026-12 # PatchTuesday # Windows",
+   "url": "https://infosec.exchange/@updatebureau/117756464693133939",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "7adf631178c5",
+   "source": "Mastodon",
+   "room": "flipboard.social",
+   "title": "",
+   "text": "Microsoft has patched 1,326 vulnerabilities in its December 2026 Patch Tuesday update, including 2 zero-day vulnerabilities that are actively being exploited in the wild! 🚨 Microsoft December 2026 Patch Tuesday, what's new Zero-Days: Patched an exploited Exchange Server cross-site scripting flaw (CVE-2026-145693) and an Azure API Management elevation of privilege flaw (CVE-2026-139934). Critical Fixes: Addressed remote code execution (RCE) vulnerabilities in Windows Hyper-V, Microsoft Office Visio, and Windows Defender (CVE-2026-135332). ⁠ NemesIIS: Fixed a critical .NET Framework RCE vulnerability (CVE-2026-142748) with a CVSS score of 9.8. ⁠ Read more https://www. windowscult.com/microsoft-patc h-tuesday-review/ # Windows11 # Microsoft # PatchTuesday",
+   "url": "https://flipboard.social/@windowscult/117755974260109427",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [
+      "secops",
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: Security engineer & SecOps",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "5d4756ff0ea1",
+   "source": "Mastodon",
+   "room": "mamot.fr",
+   "title": "",
+   "text": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange https://www. it-connect.fr/patch-tuesday-de cembre-2026-recapitulatif/ # ActuCybersécurité # Cybersécurité # PatchTuesday # Microsoft # Exchange",
+   "url": "https://mamot.fr/@benzogaga33/117755923859967382",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "b67334de2bb9",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "Microsoft has issued security updates for a Windows BitLocker vulnerability tracked as CVE-2026-124157, carrying a CVSS score of 8.8. The heap-based buffer overflow, classified as CWE-122, affects multiple versions of Windows 10, Windows 11, and Windows Server. An attack requires user interaction to connect to a malicious server, leading to code execution rather than drive decryption. Microsoft rates the issue as Importan… https:// en.hacks.gr/i-microsoft-diorth onei-provlima-asfaleias-sta-windows-poy-afora-to-bitlocker/ # Microsoft # Windows # BitLocker # PatchTuesday",
+   "url": "https://mastodon.social/@hacksgr/117755625087826673",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "409a4ec3149d",
+   "source": "Mastodon",
+   "room": "mastox.eu",
+   "title": "",
+   "text": "🚨 BREAKING: A CVSS 9.8 OPENSSH VULNERABILITY COULD LET HACKERS EXECUTE MALICIOUS CODE ON WINDOWS SERVERS WITHOUT A PASSWORD Tracked as CVE-2026-125570, the vulnerability is a stack-based buffer overflow in Microsoft OpenSSH Server. Microsoft confirms that an unauthenticated attacker could achieve remote code execution (RCE) over the network without any user interaction. Yet Microsoft has classified the vulnerability as merely \"Important\" despite assigning it a critical severity score of 9.8/10. The affected versions are Windows Server 2019, 2022 and 2025 alongside of Windows 10 and Windows 11. Microsoft released security patches on December 8 as part of its massive Patch Tuesday update. Linux and BSD implementations of OpenSSH are unaffected, and there is currently no confirmed exploitation in the wild. Full technical breakdown, affected Windows versions, security updates and mitigation guidance: https:// thecybersecguru.com/exploits/c ve-2026-125570-windows-openssh-rce/ # OpenSSH # WindowsServer # Microsoft # CyberSecurity # RCE # PatchTuesday # Windows11",
+   "url": "https://mastox.eu/@thecybersecguru/117755503038150533",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "264c126900f5",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Microsoft has patched CVE-2026-125570, a critical remote code execution vulnerability affecting OpenSSH Server on Windows, with a CVSS score of 9.8. The vulnerability involves a stack-based buffer overflow that could allow unauthenticated attackers to execute arbitrary code over the network without user interaction. Interestingly, Microsoft has classified the vulnerability as \"Important\" despite its critical CVSS rating. Affected platforms include Windows Server 2019, 2022 and 2025, alongside certain Windows 10 and Windows 11 versions. This is particularly relevant to Windows Server 2025 deployments, where OpenSSH Server comes preinstalled, although the service is disabled by default. Microsoft credited researchers using Zhipu AI's GLM model alongside NavSec for discovering the vulnerability, adding another example of AI-assisted vulnerability research identifying serious security flaws. Security updates are available through Microsoft's December 2026 Patch Tuesday release. Linux and BSD OpenSSH implementations are unaffected, and there is currently no confirmed evidence of exploitation in the wild. Administrators should audit Windows OpenSSH deployments, restrict unnecessary SSH e",
+   "url": "https://infosec.exchange/@thecybersecguru/117755492428986505",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation",
+      "compliance"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "audit",
+      "cvss",
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "573fdd03dfea",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "The number is 1,326 fixes this Patch Tuesday, but the Exchange detail matters more. Microsoft re-enabled a mitigation admins were told to remove in July, and a blocked one won't come back on its own. Check each server's status. 2016 and 2019 get no fix at all. https:// krebsonsecurity.com/2026/12/mi crosoft-patches-1300-flaws-warns-of-exchange-zero-day/ # Exchange # PatchTuesday",
+   "url": "https://mastodon.social/@askfred/117755301147125759",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "a34f2872b86a",
+   "source": "Mastodon",
+   "room": "mastox.eu",
+   "title": "",
+   "text": "🚨 BREAKING: A CRITICAL MICROSOFT IIS VULNERABILITY LETS ATTACKERS STEAL SERVER SECRETS AND ACHIEVE REMOTE CODE EXECUTION IN JUST ONE SECOND. NO LOGIN REQUIRED Full IIS2Bleed technical breakdown, proof of concept, affected Windows Server versions and patch guidance: https:// thecybersecguru.com/exploits/i is2bleed-cve-2026-145705-http-sys-iis-rce/ Dubbed IIS2Bleed (CVE-2026-145705), the flaw affects Windows HTTP.sys, the kernel driver behind Microsoft IIS. Microsoft rated it CVSS 7.5, but researchers at HWG Sababa and Equixly demonstrated something far more serious: a complete server compromise using just 39 HTTP requests. A specially crafted HTTP/2 request can leak sensitive memory from an IIS worker process, including http:// asp.net machineKey secrets stored in web.config. Researchers then used those stolen keys to forge http:// asp.net ViewState data and execute commands on the server. Their proof of concept achieved RCE in approximately ONE SECOND, without authentication, file uploads or a vulnerability in the application itself. The exploit was demonstrated against DNN (DotNetNuke), and other http:// asp.net Web Forms applications with exposed machineKey configurations could a",
+   "url": "https://mastox.eu/@thecybersecguru/117755137593702641",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": true,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 shopping for tools",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "8f316c591916",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "Patch Tuesday Dezember 2026: Microsoft schließt 1.329 Sicherheitslücken Microsoft hat mit dem Patch Tuesday im Dezember 2026 Updates für insgesamt 1.329 Sicherheitslücken veröffentlicht. Zwei davon werden bereits ausgenutzt, zwei weitere waren vor der Veröffentlichung öffentlich bekannt. Das SANS Internet Storm Center rät, zunächst die IIS-Schwachstelle „iis2bleed“ zu beheben. https://www. all-about-security.de/patch-tu esday-dezember-2026-microsoft-schliesst-1-329-sicherheitsluecken/ # patchTuesday # microsoft",
+   "url": "https://mastodon.social/@allaboutsecurity/117754793757595778",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "f95123a9b155",
+   "source": "Mastodon",
+   "room": "mastox.eu",
+   "title": "",
+   "text": "🚨 BREAKING: A CRITICAL MICROSOFT IIS VULNERABILITY LETS HACKERS EXECUTE CODE ON WINDOWS SERVERS WITH JUST ONE HTTP REQUEST. NO PASSWORD REQUIRED Full technical breakdown, affected versions, exploit demonstration and emergency patch guidance ↓ https:// thecybersecguru.com/exploits/n emesiis-cve-2026-142748-iis-rce/ Dubbed NemesIIS (CVE-2026-142748), the flaw carries a CVSS score of 9.8 and affects Microsoft IIS servers running classic http:// asp.net on .NET Framework. Researchers at Searchlight Cyber, working with OpenAI's AI models, discovered an attack that can achieve remote code execution without authentication, user interaction or a vulnerable third-party application. EVEN A FRESH WINDOWS SERVER WITH THE DEFAULT IIS WEBSITE CAN BE VULNERABLE. The issue is in http:// asp.net 's own request-processing and compilation logic. Researchers demonstrated exploitation against several Microsoft server environments, including Exchange, WSUS and Remote Desktop Web Access. A single malicious web request can be enough to execute attacker-controlled code with the privileges of the IIS worker process. Windows Server 2012 through 2025 deployments with affected IIS and http:// asp.net configura",
+   "url": "https://mastox.eu/@thecybersecguru/117754467433533275",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "b7ba61d38b71",
+   "source": "Mastodon",
+   "room": "social.vivaldi.net",
+   "title": "",
+   "text": "Okay, I give up for the day. The Windows \"Patch Tuesday\" security update installed just fine on the desktop PC, but \"failed\" all FOUR times I tried installing it on the laptop. WTF?? I'll try to download/install it again tomorrow and see if it works. If not, I'm out of ideas. # Windows # PatchTuesday",
+   "url": "https://social.vivaldi.net/@albert65/117753638377524309",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 13,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "a8851f4015f7",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Picus Security's whitepaper argues that speed of risk reduction matters more than speed of discovery. Its worked example has a mitigation validated at hour 4 and a permanent fix at day 30. It's a vendor paper, but the accountability gap it describes is very real. # CISO # CyberSecurity # VulnerabilityManagement # InfoSec # CTEM Source: https:// cybersec.picussecurity.com/s/b efore-remediation-lands-how-cisos-can-close-the-window-of-exposure-30858",
+   "url": "https://infosec.exchange/@Javvad/117756849840455572",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation",
+      "board"
+     ],
+     "personas": [
+      "leader",
+      "vm_owner"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "remediation",
+      "risk reduction"
+     ],
+     "score": 12,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+3 buyer: Security leader",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "70a780716c0b",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "CVE-2026-131530: unauthenticated code injection in the Cisco Secure Email Gateway Anti-Spam engine, exploited and in CISA KEV. Update the engine to 3.13.3-118, no reboot needed. How to check and hunt. https:// errorbudget.io/fixes/cve-2026- 131530-cisco-secure-email-gateway-antispam-code-injection # infosec # blueteam # cisco",
+   "url": "https://infosec.exchange/@errorbudget/117759005145647960",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "seg"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "email gateway",
+      "secure email gateway"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Replacing or adding to the email gateway",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Account executive and sales engineer",
+     "angle": "Run tools side by side on live mail and count what each one misses. Let the results make the case.",
+     "topic": "seg"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "468696d5f876",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Adobe ColdFusion CVE-2026-130526: CVSS 10 XXE, code execution without login. Not exploited yet per Adobe. Update to 2025 Update 15 or 2023 Update 27 before attackers move. https:// errorbudget.io/fixes/cve-2026- 130526-coldfusion-xxe-rce # infosec # patchmanagement # blueteam",
+   "url": "https://infosec.exchange/@errorbudget/117757137302136714",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "bc9bb2120b68",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "Microsoft's NemesIIS ASP.NET flaw (CVE-2026-142748) drew exploitation attempts within hours of disclosure, and an Exchange OWA zero-day remains unpatched after December's Patch Tuesday. https:// itsalreadywhen.com/field-notes /2026/12/09/field-note/?utm_source=mastodon&utm_medium=social&utm_campaign=field_note # CyberSecurity # BlueTeam # ZeroDay",
+   "url": "https://mastodon.social/@itsalreadywhen/117757059396383974",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 13,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "1ad46a79625b",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-21589: Atlassian Multiple Products EPSS surge (+87pp) CISA KEV · EPSS 91% (+87pp) · CVSS 9.3 Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -21589/ # InfoSec # CyberSecurity # CVE # KEV # CISA # ThreatIntel # BlueTeam",
+   "url": "https://infosec.exchange/@ruinmyweekend/117756265952329067",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "kev",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "725c62694e84",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Two CVSS 9.8 Exchange Server flaws allow unauthenticated code execution. Not exploited yet. Install KB5133455 (build 15.2.2562.58) on every Exchange SE server. https:// errorbudget.io/fixes/cve-2026- 132575-exchange-server-unauthenticated-rce # infosec # sysadmin # blueteam",
+   "url": "https://infosec.exchange/@errorbudget/117755725113071396",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "63b78cf68d4e",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "CVE-2026-132566: unauthenticated RCE in Windows Kerberos, CVSS 9.8. Not exploited yet. Patch domain controllers first, in waves, with the December 2026 Windows update. https:// errorbudget.io/fixes/cve-2026- 132566-windows-kerberos-unauthenticated-rce # infosec # blueteam # windows",
+   "url": "https://infosec.exchange/@errorbudget/117755206198504173",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "75aa50762c8c",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Two CVSS 9.8 SharePoint Server flaws allow unauthenticated code execution. Not exploited yet, and Microsoft rates exploitation more likely. Install KB5002953 and run the config wizard. https:// errorbudget.io/fixes/cve-2026- 130196-sharepoint-server-unauthenticated-rce # infosec # sysadmin # blueteam",
+   "url": "https://infosec.exchange/@errorbudget/117754574309526039",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "a99abfd14537",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Ivanti ITSM CVE-2026-126124 (CVSS 10): unauthenticated remote code execution. No exploitation known yet. On-prem needs the November 2026 Security Patch. How to check, patch and watch. https:// errorbudget.io/fixes/cve-2026- 126124-ivanti-itsm-deserialization-rce # infosec # blueteam # ivanti",
+   "url": "https://infosec.exchange/@errorbudget/117753747723206624",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "672c4273a7bb",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🟠 This week: CVE-2026-19478: GitLab GitLab EPSS surge (+43pp) EPSS 45% (+43pp) · CVSS 9.4 · Exploit probability jumped to 45% (+43pp since 2026-11-24). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -19478/ # InfoSec # CyberSecurity # CVE # GitLab # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117753670792683899",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "b637c83777cf",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "CVE-2026-141275: anyone who can reach an Ivanti Virtual Traffic Manager admin port can bypass login and take full control. CVSS 9.8, no known exploitation yet. Upgrade to 22.9R7. https:// errorbudget.io/fixes/cve-2026- 141275-ivanti-virtual-traffic-manager-admin-auth-bypass # infosec # sysadmin # blueteam",
+   "url": "https://infosec.exchange/@errorbudget/117753514241603457",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "14c32a912e8c",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-9198: IBM Langflow EPSS surge (+42pp) EPSS 71% (+42pp) · CVSS 9.8 · Exploit probability jumped to 71% (+42pp since 2026-11-24). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -9198/ # InfoSec # CyberSecurity # CVE # Langflow # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117753493863195325",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "cef64ddba013",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "A rogue Drupal module turned a victim's own site into a Microsoft 365 AiTM phishing host. 9 detections, 32 IOCs. Full analysis + IOCs: https:// intel.threadlinqs.com/threat/T L-2026-7822?utm_source=mastodon # ThreatIntel # edge_metrics # PHP # Chisel # Phishing",
+   "url": "https://mastodon.social/@threadlinqs/117757991847701821",
+   "date": "2026-12-09",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-10",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "account_takeover"
+     ],
+     "personas": [
+      "email_admin"
+     ],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "aitm"
+     ],
+     "score": 12,
+     "why": [
+      "+4 adjacent topic: Account takeover and MFA bypass",
+      "+3 buyer: Email & M365 admin",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Research team",
+     "angle": "Email is where most takeovers start. Connect the phishing email to the session it stole.",
+     "topic": "account_takeover"
     }
    },
    "rooms": []
@@ -3597,10 +4813,10 @@
       "dmarc",
       "spf"
      ],
-     "score": 4,
+     "score": 2,
      "why": [
       "+1 listen-only topic: DMARC, SPF and DKIM setup",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "listen",
      "who": "",
@@ -3637,13 +4853,13 @@
       "cvss",
       "patch"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Too many findings to prioritize",
       "+2 buyer: IT & infrastructure",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -3678,10 +4894,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3718,10 +4934,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3758,10 +4974,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3798,10 +5014,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3838,10 +5054,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3874,11 +5090,11 @@
      "evidence": [
       "patch"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 asking for help",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "listen",
      "who": "Sales engineer",
@@ -5716,14 +6932,13 @@
       "patch",
       "patching"
      ],
-     "score": 11,
+     "score": 10,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: Security engineer & SecOps",
-      "+2 asking for help",
-      "+1 posted this week"
+      "+2 asking for help"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -5757,11 +6972,10 @@
       "misconfigured",
       "mythos"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Security tools misconfigured or not covering everything",
-      "+2 asking for help",
-      "+1 posted this week"
+      "+2 asking for help"
      ],
      "band": "worth",
      "who": "Founder or research team",
@@ -5796,11 +7010,10 @@
      "evidence": [
       "prioritiz"
      ],
-     "score": 10,
+     "score": 9,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 buyer: Security leader",
-      "+1 posted this week"
+      "+3 buyer: Security leader"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -5838,11 +7051,10 @@
       "epss",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -5878,12 +7090,11 @@
       "kev",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -5917,12 +7128,11 @@
       "kev",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -5957,12 +7167,11 @@
       "kev",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -5995,11 +7204,10 @@
      "evidence": [
       "docusign"
      ],
-     "score": 10,
+     "score": 9,
      "why": [
       "+6 core topic: Compromised vendors and trusted senders",
-      "+3 buyer: Email & M365 admin",
-      "+1 posted this week"
+      "+3 buyer: Email & M365 admin"
      ],
      "band": "worth",
      "who": "Research team",
@@ -6034,11 +7242,10 @@
      "evidence": [
       "docusign"
      ],
-     "score": 10,
+     "score": 9,
      "why": [
       "+6 core topic: Compromised vendors and trusted senders",
-      "+3 buyer: Email & M365 admin",
-      "+1 posted this week"
+      "+3 buyer: Email & M365 admin"
      ],
      "band": "worth",
      "who": "Research team",
@@ -6073,12 +7280,11 @@
       "cvss",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -6112,11 +7318,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 asking for help",
-      "+1 posted this week"
+      "+2 asking for help"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -6151,11 +7356,10 @@
      "evidence": [
       "agentic"
      ],
-     "score": 4,
+     "score": 3,
      "why": [
       "+1 listen-only topic: Securing AI and agents",
-      "+2 buyer: Security engineer & SecOps",
-      "+1 posted this week"
+      "+2 buyer: Security engineer & SecOps"
      ],
      "band": "listen",
      "who": "",
@@ -6189,11 +7393,10 @@
       "dkim",
       "dmarc"
      ],
-     "score": 4,
+     "score": 3,
      "why": [
       "+1 listen-only topic: DMARC, SPF and DKIM setup",
-      "+2 asking for help",
-      "+1 posted this week"
+      "+2 asking for help"
      ],
      "band": "listen",
      "who": "",
