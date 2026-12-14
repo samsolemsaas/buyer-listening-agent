@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T05:14Z",
+ "generated": "2026-12-14T04:24Z",
  "default_lens": "nagomi",
  "window_days": 90,
  "reply_window_days": 14,
  "last_run": {
-  "new": 16,
+  "new": 20,
   "by_source": {
-   "Mastodon": 16
+   "Mastodon": 20
   }
  },
  "rooms_norms": {
@@ -102,23 +102,23 @@
      "fit": 3,
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "who": "Sales engineer",
-     "total": 405,
-     "recent": 156,
+     "total": 422,
+     "recent": 169,
      "prior": 51,
-     "change": 206,
+     "change": 231,
      "weekly": [
       0,
-      0,
-      14,
-      56,
-      38,
-      24,
+      1,
+      18,
+      55,
+      36,
+      25,
       11,
-      58,
-      7,
-      44,
-      61,
-      91
+      59,
+      5,
+      48,
+      62,
+      101
      ],
      "open": 59,
      "open_examples": [
@@ -149,7 +149,7 @@
       "mastodon.social",
       "Hacker News"
      ],
-     "score": 166.5
+     "score": 167.0
     },
     {
      "key": "prioritization",
@@ -157,23 +157,23 @@
      "fit": 3,
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "who": "Sales engineer",
-     "total": 371,
-     "recent": 122,
-     "prior": 100,
-     "change": 22,
+     "total": 388,
+     "recent": 134,
+     "prior": 101,
+     "change": 33,
      "weekly": [
       0,
-      0,
-      16,
-      50,
+      1,
+      20,
+      47,
       22,
-      19,
-      11,
-      35,
+      20,
+      10,
+      38,
+      54,
+      47,
       58,
-      43,
-      57,
-      60
+      71
      ],
      "open": 28,
      "open_examples": [
@@ -200,11 +200,11 @@
       }
      ],
      "rooms": [
-      "mastodon.social",
       "infosec.exchange",
+      "mastodon.social",
       "mastox.eu"
      ],
-     "score": 73.3
+     "score": 76.3
     },
     {
      "key": "board",
@@ -221,9 +221,9 @@
       1,
       0,
       2,
-      1,
+      2,
       3,
-      1,
+      0,
       3,
       1,
       0,
@@ -329,18 +329,18 @@
      "who": "",
      "total": 23,
      "recent": 2,
-     "prior": 10,
-     "change": -80,
+     "prior": 9,
+     "change": -78,
      "weekly": [
-      0,
       1,
+      0,
       1,
       1,
       3,
       2,
       2,
-      2,
-      7,
+      3,
+      6,
       2,
       1,
       1
@@ -426,8 +426,8 @@
       0,
       0,
       1,
-      0,
       1,
+      0,
       1,
       0
      ],
@@ -484,13 +484,13 @@
      "who": "Research team posts findings.",
      "norms": "Research and findings travel. Product posts don't.",
      "url": "https://infosec.exchange/",
-     "score": 20.8,
+     "score": 21.0,
      "why": [
       "+4 audience fit (2 of 3)",
-      "+15.8 238 relevant conversations there",
+      "+16.0 255 relevant conversations there",
       "+1 easy to join"
      ],
-     "hosted": 238,
+     "hosted": 255,
      "mentions": 0,
      "evidence": []
     },
@@ -987,32 +987,36 @@
    ],
    "phrases": [
     {
+     "phrase": "infosec cybersecurity",
+     "count": 107
+    },
+    {
+     "phrase": "patch guide",
+     "count": 96
+    },
+    {
+     "phrase": "guide https ruinmyweekend",
+     "count": 96
+    },
+    {
      "phrase": "cybersecurity infosec",
      "count": 96
     },
     {
-     "phrase": "infosec cybersecurity",
+     "phrase": "cybersecurity cve",
      "count": 92
     },
     {
-     "phrase": "patch guide",
-     "count": 80
+     "phrase": "threatintel blueteam",
+     "count": 92
     },
     {
-     "phrase": "guide https ruinmyweekend",
-     "count": 80
+     "phrase": "ruinmyweekend com cve",
+     "count": 82
     },
     {
      "phrase": "cve vulnerability",
      "count": 78
-    },
-    {
-     "phrase": "cybersecurity cve",
-     "count": 76
-    },
-    {
-     "phrase": "threatintel blueteam",
-     "count": 76
     },
     {
      "phrase": "score cvss",
@@ -1039,32 +1043,44 @@
      "count": 74
     },
     {
-     "phrase": "ruinmyweekend com cve",
-     "count": 66
+     "phrase": "epss surge",
+     "count": 72
+    },
+    {
+     "phrase": "exploit probability",
+     "count": 69
+    },
+    {
+     "phrase": "probability jumped",
+     "count": 69
+    },
+    {
+     "phrase": "since patch",
+     "count": 69
+    },
+    {
+     "phrase": "blueteam devops",
+     "count": 68
     },
     {
      "phrase": "patch tuesday",
      "count": 61
     },
     {
-     "phrase": "epss surge",
-     "count": 56
+     "phrase": "cvss exploit",
+     "count": 59
     },
     {
-     "phrase": "exploit probability",
-     "count": 53
+     "phrase": "patch today",
+     "count": 51
     },
     {
-     "phrase": "probability jumped",
-     "count": 53
+     "phrase": "cve cve-2026",
+     "count": 50
     },
     {
-     "phrase": "since patch",
-     "count": 53
-    },
-    {
-     "phrase": "blueteam devops",
-     "count": 53
+     "phrase": "cve-2026 infosec",
+     "count": 50
     },
     {
      "phrase": "product splunk",
@@ -1079,24 +1095,8 @@
      "count": 46
     },
     {
-     "phrase": "cvss exploit",
-     "count": 44
-    },
-    {
-     "phrase": "cve cve-2026",
-     "count": 40
-    },
-    {
-     "phrase": "cve-2026 infosec",
-     "count": 40
-    },
-    {
      "phrase": "splunk updated",
      "count": 39
-    },
-    {
-     "phrase": "patch today",
-     "count": 37
     },
     {
      "phrase": "splunk soar",
@@ -1108,32 +1108,32 @@
     }
    ],
    "quotes": {
-    "remediation": [
-     {
-      "text": "Microsoft patched ~6,500 CVEs in 2026, up 474% from 2025.",
-      "url": "https://infosec.exchange/@excludingpauli/117776977846222949",
-      "room": "infosec.exchange",
-      "date": "2026-12-13"
-     },
-     {
-      "text": "csoonline.com/article/4258156/ december-patch-tuesday-report-year-closes-with-microsoft-having-fixed-almost-6500-holes-an-annual-record.html # vulnerabilities # ciso",
-      "url": "https://infosec.exchange/@excludingpauli/117776977846222949",
-      "room": "infosec.exchange",
-      "date": "2026-12-13"
-     }
-    ],
     "prioritization": [
      {
-      "text": "🔴 Patch today: CVE-2025-49704: Microsoft SharePoint EPSS surge (+91pp) EPSS 100% (+91pp) · CVSS 8.8 · Exploit probability jumped to 100% (+91pp since 2026-11-28).",
-      "url": "https://infosec.exchange/@ruinmyweekend/117776497009654398",
+      "text": "🔴 Patch today: CVE-2026-63077: JetBrains TeamCity EPSS surge (+83pp) EPSS 93% (+83pp) · CVSS 9.8 · Exploit probability jumped to 93% (+83pp since 2026-11-29).",
+      "url": "https://infosec.exchange/@ruinmyweekend/117782395174572275",
       "room": "infosec.exchange",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
      },
      {
-      "text": "🔴 Patch today: CVE-2024-21412: Microsoft Windows EPSS surge (+92pp) EPSS 99% (+92pp) · CVSS 8.1 · Exploit probability jumped to 99% (+92pp since 2026-11-28).",
-      "url": "https://infosec.exchange/@ruinmyweekend/117776438023223416",
+      "text": "🔴 Patch today: CVE-2026-42271: BerriAI LiteLLM EPSS surge (+87pp) EPSS 94% (+87pp) · CVSS 8.7 · Exploit probability jumped to 94% (+87pp since 2026-11-29).",
+      "url": "https://infosec.exchange/@ruinmyweekend/117782336266056546",
       "room": "infosec.exchange",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
+     }
+    ],
+    "remediation": [
+     {
+      "text": "Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -63077/ # InfoSec # CyberSecurity # CVE # JetBrains # ThreatIntel # BlueTeam # DevOps",
+      "url": "https://infosec.exchange/@ruinmyweekend/117782395174572275",
+      "room": "infosec.exchange",
+      "date": "2026-12-14"
+     },
+     {
+      "text": "Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -42271/ # InfoSec # CyberSecurity # CVE # LiteLLM # ThreatIntel # BlueTeam # DevOps",
+      "url": "https://infosec.exchange/@ruinmyweekend/117782336266056546",
+      "room": "infosec.exchange",
+      "date": "2026-12-14"
      }
     ],
     "board": [
@@ -1230,7 +1230,7 @@
     ]
    },
    "brief": {},
-   "count": 537
+   "count": 554
   },
   "ocean": {
    "company": {
@@ -1299,10 +1299,10 @@
      "fit": 3,
      "angle": "Run tools side by side on live mail and count what each one misses. Let the results make the case.",
      "who": "Account executive and sales engineer",
-     "total": 26,
-     "recent": 14,
+     "total": 27,
+     "recent": 15,
      "prior": 3,
-     "change": 367,
+     "change": 400,
      "weekly": [
       0,
       0,
@@ -1315,7 +1315,7 @@
       2,
       1,
       0,
-      14
+      15
      ],
      "open": 5,
      "open_examples": [
@@ -1346,62 +1346,7 @@
       "mastodon.social",
       "Hacker News"
      ],
-     "score": 50.3
-    },
-    {
-     "key": "trusted_senders",
-     "label": "Compromised vendors and trusted senders",
-     "fit": 3,
-     "angle": "Trusted infrastructure is the new attack path. A known sender or a real DocuSign link doesn't make an email safe.",
-     "who": "Research team",
-     "total": 15,
-     "recent": 6,
-     "prior": 3,
-     "change": 100,
-     "weekly": [
-      0,
-      0,
-      1,
-      0,
-      2,
-      0,
-      2,
-      1,
-      2,
-      3,
-      3,
-      1
-     ],
-     "open": 5,
-     "open_examples": [
-      {
-       "title": "Typos are no longer a phishing tell: AI lures and lookalike domains pass SPF, DKIM and DMA",
-       "url": "https://mastodon.social/@threadlinqs/117723029838342471",
-       "room": "mastodon.social",
-       "date": "2026-12-03",
-       "replies": 0
-      },
-      {
-       "title": "Phishing now arrives from DocuSign and QuickBooks themselves - SPF, DKIM and DMARC all pas",
-       "url": "https://mastodon.social/@threadlinqs/117668141504180047",
-       "room": "mastodon.social",
-       "date": "2026-11-23",
-       "replies": 0
-      },
-      {
-       "title": "From the KBY archive: a DMARC record with p=reject can sit beside spoofed mail reaching in",
-       "url": "https://mastodon.social/@kbytech/117653739864544272",
-       "room": "mastodon.social",
-       "date": "2026-11-21",
-       "replies": 0
-      }
-     ],
-     "rooms": [
-      "mastodon.social",
-      "social.raytec.co",
-      "infosec.exchange"
-     ],
-     "score": 31.5
+     "score": 50.8
     },
     {
      "key": "bec",
@@ -1418,9 +1363,9 @@
       0,
       0,
       7,
-      5,
+      6,
       1,
-      1,
+      0,
       2,
       5,
       1,
@@ -1463,29 +1408,36 @@
      "fit": 1,
      "angle": "",
      "who": "",
-     "total": 65,
-     "recent": 13,
+     "total": 67,
+     "recent": 14,
      "prior": 14,
-     "change": -7,
+     "change": 0,
      "weekly": [
       0,
-      0,
-      6,
+      1,
+      5,
       2,
-      7,
-      4,
-      10,
-      10,
-      11,
+      8,
       3,
+      15,
       7,
-      5
+      10,
+      4,
+      6,
+      6
      ],
-     "open": 35,
+     "open": 36,
      "open_examples": [
       {
        "title": "🚀 Read Your DMARC Reports with Python Turn compressed DMARC XML reports into actionable in",
        "url": "https://mastodon.social/@anshupathak/117777237197659473",
+       "room": "mastodon.social",
+       "date": "2026-12-13",
+       "replies": 0
+      },
+      {
+       "title": "Sunday data: 41,728 domains (1.4% of SPF records) still use the ptr mechanism, from our SP",
+       "url": "https://mastodon.social/@meysam81/117779359372189526",
        "room": "mastodon.social",
        "date": "2026-12-13",
        "replies": 0
@@ -1496,13 +1448,6 @@
        "room": "mastodon.social",
        "date": "2026-12-08",
        "replies": 0
-      },
-      {
-       "title": "Errata ruling on RFC 9989 (2 Dec): three rejected, and two of them were about §4.10.1. Tha",
-       "url": "https://mastodon.social/@meysam81/117751047808505066",
-       "room": "mastodon.social",
-       "date": "2026-12-08",
-       "replies": 0
       }
      ],
      "rooms": [
@@ -1510,7 +1455,62 @@
       "infosec.exchange",
       "Hacker News"
      ],
-     "score": 23.5
+     "score": 24.1
+    },
+    {
+     "key": "trusted_senders",
+     "label": "Compromised vendors and trusted senders",
+     "fit": 3,
+     "angle": "Trusted infrastructure is the new attack path. A known sender or a real DocuSign link doesn't make an email safe.",
+     "who": "Research team",
+     "total": 15,
+     "recent": 4,
+     "prior": 5,
+     "change": -20,
+     "weekly": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2,
+      1,
+      3,
+      2,
+      3,
+      1
+     ],
+     "open": 5,
+     "open_examples": [
+      {
+       "title": "Typos are no longer a phishing tell: AI lures and lookalike domains pass SPF, DKIM and DMA",
+       "url": "https://mastodon.social/@threadlinqs/117723029838342471",
+       "room": "mastodon.social",
+       "date": "2026-12-03",
+       "replies": 0
+      },
+      {
+       "title": "Phishing now arrives from DocuSign and QuickBooks themselves - SPF, DKIM and DMARC all pas",
+       "url": "https://mastodon.social/@threadlinqs/117668141504180047",
+       "room": "mastodon.social",
+       "date": "2026-11-23",
+       "replies": 0
+      },
+      {
+       "title": "From the KBY archive: a DMARC record with p=reject can sit beside spoofed mail reaching in",
+       "url": "https://mastodon.social/@kbytech/117653739864544272",
+       "room": "mastodon.social",
+       "date": "2026-11-21",
+       "replies": 0
+      }
+     ],
+     "rooms": [
+      "mastodon.social",
+      "social.raytec.co",
+      "infosec.exchange"
+     ],
+     "score": 19.5
     },
     {
      "key": "ai_phishing",
@@ -1532,8 +1532,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0
      ],
      "open": 0,
@@ -1552,20 +1552,20 @@
      "angle": "Email is where most takeovers start. Connect the phishing email to the session it stole.",
      "who": "Research team",
      "total": 13,
-     "recent": 3,
-     "prior": 3,
-     "change": 0,
+     "recent": 1,
+     "prior": 5,
+     "change": -80,
      "weekly": [
       0,
       0,
       0,
       0,
       3,
-      0,
+      1,
+      2,
+      1,
+      2,
       3,
-      1,
-      1,
-      4,
       0,
       1
      ],
@@ -1619,9 +1619,9 @@
       0,
       0,
       0,
+      1,
+      1,
       0,
-      1,
-      1,
       1
      ],
      "open": 1,
@@ -1655,8 +1655,8 @@
       0,
       0,
       1,
-      0,
-      2,
+      1,
+      1,
       0,
       1,
       0,
@@ -1779,13 +1779,13 @@
      "who": "Research team posts findings.",
      "norms": "Research and findings travel. Product posts don't.",
      "url": "https://infosec.exchange/",
-     "score": 17.0,
+     "score": 17.1,
      "why": [
       "+6 audience fit (3 of 3)",
-      "+10.0 31 relevant conversations there",
+      "+10.1 32 relevant conversations there",
       "+1 easy to join"
      ],
-     "hosted": 31,
+     "hosted": 32,
      "mentions": 0,
      "evidence": []
     },
@@ -2256,70 +2256,74 @@
    "phrases": [
     {
      "phrase": "source mastodon",
-     "count": 28
+     "count": 29
     },
     {
      "phrase": "utm source",
-     "count": 27
+     "count": 28
     },
     {
      "phrase": "mastodon utm",
-     "count": 24
+     "count": 25
     },
     {
      "phrase": "utm medium",
-     "count": 24
+     "count": 25
     },
     {
      "phrase": "social utm",
-     "count": 23
+     "count": 24
     },
     {
      "phrase": "utm campaign",
-     "count": 23
+     "count": 24
     },
     {
      "phrase": "medium social",
-     "count": 21
+     "count": 22
     },
     {
      "phrase": "dmarc emailsecurity",
-     "count": 17
+     "count": 18
+    },
+    {
+     "phrase": "secure email",
+     "count": 15
+    },
+    {
+     "phrase": "utm content",
+     "count": 15
     },
     {
      "phrase": "spf dkim",
      "count": 15
     },
     {
-     "phrase": "secure email",
-     "count": 14
-    },
-    {
-     "phrase": "utm content",
-     "count": 14
-    },
-    {
      "phrase": "email gateway",
-     "count": 13
+     "count": 14
     },
     {
      "phrase": "dkim dmarc",
      "count": 10
     },
     {
+     "phrase": "emailsecurity sysadmin",
+     "count": 9
+    },
+    {
      "phrase": "cisco secure",
      "count": 8
     },
     {
-     "phrase": "emailsecurity sysadmin",
-     "count": 8
+     "phrase": "active exploitation",
+     "count": 7
     },
     {
      "phrase": "anti-spam engine",
-     "count": 6
+     "count": 7
     },
     {
-     "phrase": "active exploitation",
+     "phrase": "emailsecurity infosec",
      "count": 6
     },
     {
@@ -2369,39 +2373,35 @@
     {
      "phrase": "iocs https intel",
      "count": 5
-    },
-    {
-     "phrase": "threadlinqs com threat",
-     "count": 5
     }
    ],
    "quotes": {
     "authentication": [
      {
-      "text": "🚀 Read Your DMARC Reports with Python Turn compressed DMARC XML reports into actionable insights with a lightweight Python script.",
-      "url": "https://mastodon.social/@anshupathak/117777237197659473",
+      "text": "YHP DMARC is hosted DMARC, SPF, MTA-STS and BIMI from Cloudtria.",
+      "url": "https://mastodon.social/@yhpdmarc/117782646956312220",
       "room": "mastodon.social",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
      },
      {
-      "text": "Learn to safely parse attachments, identify SPF and DKIM alignment failures, detect unauthorized senders, and prepare your domain for DMARC enforcement.",
-      "url": "https://mastodon.social/@anshupathak/117777237197659473",
+      "text": "We help organisations stop people faking their email and get to p=reject without guesswork.",
+      "url": "https://mastodon.social/@yhpdmarc/117782646956312220",
       "room": "mastodon.social",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
      }
     ],
     "seg": [
+     {
+      "text": "Cisco reports active exploitation of CVE-2026-131530 in Secure Email Gateway’s Anti-Spam engine.",
+      "url": "https://infosec.exchange/@adrianhollister/117779803759236396",
+      "room": "infosec.exchange",
+      "date": "2026-12-13"
+     },
      {
       "text": "Cisco says attackers are exploiting CVE-2026-131530 in Secure Email Gateway, where code hidden in certain SMTP headers runs as root with no login.",
       "url": "https://mastodon.social/@ping_praneeth/117773937758506329",
       "room": "mastodon.social",
       "date": "2026-12-12"
-     },
-     {
-      "text": "CVE-2026-131530 — Cisco Secure Email Gateway CVSS 6.5.",
-      "url": "https://mastodon.social/@threataft/117765165595595678",
-      "room": "mastodon.social",
-      "date": "2026-12-11"
      }
     ],
     "trusted_senders": [
@@ -2504,10 +2504,561 @@
     ]
    },
    "brief": {},
-   "count": 130
+   "count": 133
   }
  },
  "conversations": [
+  {
+   "id": "7a2b26b71fc0",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-63077: JetBrains TeamCity EPSS surge (+83pp) EPSS 93% (+83pp) · CVSS 9.8 · Exploit probability jumped to 93% (+83pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -63077/ # InfoSec # CyberSecurity # CVE # JetBrains # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117782395174572275",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "6aad8ad9a686",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-42271: BerriAI LiteLLM EPSS surge (+87pp) EPSS 94% (+87pp) · CVSS 8.7 · Exploit probability jumped to 94% (+87pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -42271/ # InfoSec # CyberSecurity # CVE # LiteLLM # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117782336266056546",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "3f03fd8b9ccc",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-35616: Fortinet FortiClient EMS EPSS surge (+85pp) EPSS 94% (+85pp) · CVSS 9.1 · Exploit probability jumped to 94% (+85pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -35616/ # InfoSec # CyberSecurity # CVE # Fortinet # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117782277276303284",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "3200255ab4d6",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-35273: Oracle PeopleSoft Enterprise PeopleTools EPSS surge (+88pp) EPSS 97% (+88pp) · CVSS 9.8 · Exploit probability jumped to 97% (+88pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -35273/ # InfoSec # CyberSecurity # CVE # Oracle # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117782218280991712",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "35b0ce872d36",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-34486: Apache Tomcat EPSS surge (+92pp) EPSS 98% (+92pp) · CVSS 7.5 · Exploit probability jumped to 98% (+92pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -34486/ # InfoSec # CyberSecurity # CVE # Tomcat # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117782159341138980",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "f4de95a1b98e",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-24858: Fortinet Multiple Products EPSS surge (+85pp) EPSS 87% (+85pp) · CVSS 9.4 · Exploit probability jumped to 87% (+85pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -24858/ # InfoSec # CyberSecurity # CVE # Fortinet # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117782100354386621",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "50034044b917",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-20230: Cisco Unified Communications Manager EPSS surge (+87pp) EPSS 89% (+87pp) · CVSS 8.6 · Exploit probability jumped to 89% (+87pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -20230/ # InfoSec # CyberSecurity # CVE # Cisco # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117782041379216104",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "291b3b6e40cf",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-20182: Cisco Catalyst SD-WAN EPSS surge (+83pp) EPSS 91% (+83pp) · CVSS 10.0 · Exploit probability jumped to 91% (+83pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -20182/ # InfoSec # CyberSecurity # CVE # Cisco # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117781982398394524",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "5ddc349f7058",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-20127: Cisco Catalyst SD-WAN Controller and Manager EPSS surge (+90pp) EPSS 92% (+90pp) · CVSS 10.0 · Exploit probability jumped to 92% (+90pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -20127/ # InfoSec # CyberSecurity # CVE # Cisco # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117781923435544469",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "b7d59c3f3285",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-1731: BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) EPSS surge (+83pp) EPSS 92% (+83pp) · CVSS 9.9 · Exploit probability jumped to 92% (+83pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -1731/ # InfoSec # CyberSecurity # CVE # BeyondTrust # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117781864429632539",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "3fadc68bff4f",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2025-8088: RARLAB WinRAR EPSS surge (+89pp) EPSS 93% (+89pp) · CVSS 8.4 · Exploit probability jumped to 93% (+89pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2025 -8088/ # InfoSec # CyberSecurity # CVE # ThreatIntel # BlueTeam # DevOps # SysAdmin",
+   "url": "https://infosec.exchange/@ruinmyweekend/117781805371149439",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "4a1938a701fc",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🟠 This week: CVE-2025-11371: Gladinet CentreStack and Triofox EPSS surge (+87pp) EPSS 96% (+87pp) · CVSS 7.5 · Exploit probability jumped to 96% (+87pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2025 -11371/ # InfoSec # CyberSecurity # CVE # ThreatIntel # BlueTeam # DevOps # SysAdmin",
+   "url": "https://infosec.exchange/@ruinmyweekend/117781746457100596",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "c1b7da2416dd",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "Hello, Mastodon. YHP DMARC is hosted DMARC, SPF, MTA-STS and BIMI from Cloudtria. We help organisations stop people faking their email and get to p=reject without guesswork. MSPs can resell it under their own brand. Here we share plain-English guides on email authentication, DMARC reports and deliverability. Questions welcome. https:// yhpdmarc.com # introduction # DMARC # EmailSecurity # InfoSec",
+   "url": "https://mastodon.social/@yhpdmarc/117782646956312220",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "authentication"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "dmarc",
+      "email authentication",
+      "p=reject",
+      "spf"
+     ],
+     "score": 4,
+     "why": [
+      "+1 listen-only topic: DMARC, SPF and DKIM setup",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "",
+     "angle": "",
+     "topic": "authentication"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "35d8287e2e7b",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "CVE-2026-151181: Yurunsoft YurunHttp (<5.2.0) disables TLS cert validation by default (CRITICAL, CVSS 9.1). MITM attackers can intercept/modify HTTPS traffic. Patch by upgrading to 5.2.0+. https:// radar.offseq.com/threat/cve-20 26-151181-improper-certificate-validation-in-yurunsoft-yurunhttp-4121859988d0b7f9 # OffSeq # CVE # AppSec # Infosec",
+   "url": "https://infosec.exchange/@offseq/117782428884337489",
+   "date": "2026-12-14",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
   {
    "id": "94710807a0ef",
    "source": "Mastodon",
@@ -2937,6 +3488,239 @@
    "rooms": []
   },
   {
+   "id": "e2ac20d97f77",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2025-68613: n8n n8n EPSS surge (+83pp) EPSS 97% (+83pp) · CVSS 10.0 · Exploit probability jumped to 97% (+83pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2025 -68613/ # InfoSec # CyberSecurity # CVE # n8n # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117780330903939692",
+   "date": "2026-12-13",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "59414ddffec7",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2025-61882: Oracle E-Business Suite EPSS surge (+87pp) EPSS 100% (+87pp) · CVSS 9.8 · Exploit probability jumped to 100% (+87pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2025 -61882/ # InfoSec # CyberSecurity # CVE # Oracle # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117780271894459304",
+   "date": "2026-12-13",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "973e08d65ee3",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2025-49706: Microsoft SharePoint EPSS surge (+96pp) EPSS 100% (+96pp) · Exploit probability jumped to 100% (+96pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2025 -49706/ # InfoSec # CyberSecurity # CVE # SharePoint # Microsoft # ThreatIntel # BlueTeam",
+   "url": "https://infosec.exchange/@ruinmyweekend/117780212901630630",
+   "date": "2026-12-13",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "ab9816425829",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🟠 This week: CVE-2023-23397: Microsoft Office EPSS surge (+83pp) EPSS 97% (+83pp) · CVSS 9.8 · Exploit probability jumped to 97% (+83pp since 2026-11-29). Patch guide: https:// ruinmyweekend.com/cve/CVE-2023 -23397/ # InfoSec # CyberSecurity # CVE # Microsoft # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117780153970240532",
+   "date": "2026-12-13",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "117d1a98cdc9",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Cisco reports active exploitation of CVE-2026-131530 in Secure Email Gateway’s Anti-Spam engine. A crafted email carrying code in certain SMTP headers can lead to arbitrary command execution as root on affected appliances. Cisco rates the advisory Critical despite its 6.5 CVSS score because the chain of weaknesses can elevate privileges to root. Check for compromise and preserve logs before updating to Anti-Spam engine 3.13.3-118 or later. Automatically updated appliances still need that check because exploitation may have preceded the fix. https:// sec.cloudapps.cisco.com/securi ty/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW # InfoSec # EmailSecurity # CyberSecurity",
+   "url": "https://infosec.exchange/@adrianhollister/117779803759236396",
+   "date": "2026-12-13",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "seg"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "email gateway",
+      "secure email gateway"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Replacing or adding to the email gateway",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Account executive and sales engineer",
+     "angle": "Run tools side by side on live mail and count what each one misses. Let the results make the case.",
+     "topic": "seg"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "c0d736d7f774",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "Sunday data: 41,728 domains (1.4% of SPF records) still use the ptr mechanism, from our SPF Supply Chain 2026 study (scanned 27 Feb 2026). RFC 7208 says ptr should not be published: slow, unreliable when reverse DNS breaks, and it counts toward the 10-lookup limit. Replace it with ip4/ip6. https:// dmarcguard.io/blog/spf-record- syntax/?utm_source=mastodon&utm_medium=social&utm_campaign=social-2026-w50&utm_content=1213-us-spf-ptr # SPF # DNS # EmailSecurity # SysAdmin",
+   "url": "https://mastodon.social/@meysam81/117779359372189526",
+   "date": "2026-12-13",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-14",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "authentication"
+     ],
+     "personas": [
+      "email_admin"
+     ],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "dmarc",
+      "spf"
+     ],
+     "score": 9,
+     "why": [
+      "+1 listen-only topic: DMARC, SPF and DKIM setup",
+      "+3 buyer: Email & M365 admin",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "",
+     "angle": "",
+     "topic": "authentication"
+    }
+   },
+   "rooms": []
+  },
+  {
    "id": "8d5398d4233b",
    "source": "Mastodon",
    "room": "mastodon.social",
@@ -3350,10 +4134,10 @@
       "email gateway",
       "secure email gateway"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Replacing or adding to the email gateway",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Account executive and sales engineer",
@@ -3388,13 +4172,13 @@
      "evidence": [
       "patch"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: IT & infrastructure",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -3427,13 +4211,13 @@
      "evidence": [
       "patch"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: IT & infrastructure",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -3465,10 +4249,10 @@
       "cvss",
       "kev"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3487,10 +4271,10 @@
       "email gateway",
       "secure email gateway"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Replacing or adding to the email gateway",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Account executive and sales engineer",
@@ -3525,13 +4309,13 @@
      "evidence": [
       "remediation"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: Security engineer & SecOps",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -3564,10 +4348,10 @@
       "cvss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3602,10 +4386,10 @@
       "cvss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3640,10 +4424,10 @@
       "cvss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3678,13 +4462,13 @@
      "evidence": [
       "patch"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: IT & infrastructure",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -3717,10 +4501,10 @@
       "audit",
       "cvss"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -3755,12 +4539,12 @@
       "remediation",
       "ticket"
      ],
-     "score": 15,
+     "score": 13,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 asking for help",
       "+4 nobody has answered",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "today",
      "who": "Sales engineer",
@@ -3795,13 +4579,13 @@
      "evidence": [
       "patch"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: IT & infrastructure",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -3834,13 +4618,13 @@
      "evidence": [
       "patch"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: IT & infrastructure",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -3874,13 +4658,13 @@
       "patch",
       "patching"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: Security engineer & SecOps",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -3914,13 +4698,13 @@
       "patch",
       "patching"
      ],
-     "score": 11,
+     "score": 9,
      "why": [
       "+6 core topic: Getting fixes owned and done",
       "+2 buyer: Security engineer & SecOps",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
-     "band": "today",
+     "band": "worth",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
@@ -3953,10 +4737,10 @@
       "cvss",
       "patch"
      ],
-     "score": 9,
+     "score": 7,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+3 posted in the last 2 days"
+      "+1 posted this week"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -7325,12 +8109,11 @@
       "cvss",
       "misconfig"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7369,11 +8152,10 @@
       "sla",
       "ticket"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -7408,12 +8190,11 @@
       "cvss",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7448,12 +8229,11 @@
       "kev",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7490,11 +8270,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -7532,11 +8311,10 @@
       "kev",
       "patch"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
@@ -7573,12 +8351,11 @@
       "kev",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7613,12 +8390,11 @@
       "kev",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7652,12 +8428,11 @@
       "kev",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7690,12 +8465,11 @@
       "kev",
       "patch"
      ],
-     "score": 7,
+     "score": 6,
      "why": [
-      "+6 core topic: Too many findings to prioritize",
-      "+1 posted this week"
+      "+6 core topic: Too many findings to prioritize"
      ],
-     "band": "worth",
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "topic": "prioritization"
@@ -7728,11 +8502,10 @@
      "evidence": [
       "cvss"
      ],
-     "score": 9,
+     "score": 8,
      "why": [
       "+6 core topic: Too many findings to prioritize",
-      "+2 buyer: IT & infrastructure",
-      "+1 posted this week"
+      "+2 buyer: IT & infrastructure"
      ],
      "band": "worth",
      "who": "Sales engineer",
