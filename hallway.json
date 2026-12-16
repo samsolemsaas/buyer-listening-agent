@@ -1,14 +1,13 @@
 {
- "generated": "2026-12-16T06:35Z",
+ "generated": "2026-12-16T21:46Z",
  "default_lens": "nagomi",
  "window_days": 90,
  "reply_window_days": 14,
  "last_run": {
-  "new": 15,
+  "new": 13,
   "by_source": {
-   "Hacker News": 1,
    "Mastodon": 12,
-   "Press": 2
+   "Press": 1
   }
  },
  "rooms_norms": {
@@ -104,10 +103,10 @@
      "fit": 3,
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "who": "Sales engineer",
-     "total": 439,
-     "recent": 170,
+     "total": 446,
+     "recent": 177,
      "prior": 64,
-     "change": 166,
+     "change": 177,
      "weekly": [
       0,
       3,
@@ -120,7 +119,7 @@
       20,
       51,
       89,
-      74
+      81
      ],
      "open": 60,
      "open_examples": [
@@ -151,7 +150,7 @@
       "mastodon.social",
       "Hacker News"
      ],
-     "score": 160.1
+     "score": 163.2
     },
     {
      "key": "prioritization",
@@ -159,10 +158,10 @@
      "fit": 3,
      "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
      "who": "Sales engineer",
-     "total": 402,
-     "recent": 134,
+     "total": 407,
+     "recent": 139,
      "prior": 110,
-     "change": 22,
+     "change": 26,
      "weekly": [
       0,
       3,
@@ -175,7 +174,7 @@
       66,
       49,
       69,
-      58
+      63
      ],
      "open": 28,
      "open_examples": [
@@ -206,7 +205,7 @@
       "mastodon.social",
       "mastox.eu"
      ],
-     "score": 73.7
+     "score": 74.8
     },
     {
      "key": "controls",
@@ -336,10 +335,10 @@
      "fit": 1,
      "angle": "",
      "who": "",
-     "total": 25,
-     "recent": 4,
+     "total": 26,
+     "recent": 5,
      "prior": 8,
-     "change": -50,
+     "change": -38,
      "weekly": [
       1,
       0,
@@ -352,7 +351,7 @@
       6,
       1,
       0,
-      3
+      4
      ],
      "open": 4,
      "open_examples": [
@@ -383,7 +382,7 @@
       "infosec.exchange",
       "welley.social"
      ],
-     "score": 6.7
+     "score": 6.8
     },
     {
      "key": "sprawl",
@@ -496,10 +495,10 @@
      "score": 21.2,
      "why": [
       "+4 audience fit (2 of 3)",
-      "+16.2 269 relevant conversations there",
+      "+16.2 272 relevant conversations there",
       "+1 easy to join"
      ],
-     "hosted": 269,
+     "hosted": 272,
      "mentions": 0,
      "evidence": []
     },
@@ -997,99 +996,103 @@
    "phrases": [
     {
      "phrase": "infosec cybersecurity",
-     "count": 114
+     "count": 116
     },
     {
      "phrase": "patch guide",
-     "count": 107
+     "count": 108
     },
     {
      "phrase": "guide https ruinmyweekend",
-     "count": 107
+     "count": 108
     },
     {
      "phrase": "cybersecurity cve",
-     "count": 103
+     "count": 105
     },
     {
      "phrase": "threatintel blueteam",
-     "count": 102
+     "count": 103
     },
     {
      "phrase": "cybersecurity infosec",
-     "count": 92
+     "count": 93
     },
     {
      "phrase": "ruinmyweekend com cve",
-     "count": 91
+     "count": 92
     },
     {
      "phrase": "epss surge",
-     "count": 79
+     "count": 80
     },
     {
      "phrase": "exploit probability",
-     "count": 76
+     "count": 77
     },
     {
      "phrase": "probability jumped",
-     "count": 76
+     "count": 77
     },
     {
      "phrase": "since patch",
-     "count": 76
+     "count": 77
     },
     {
      "phrase": "blueteam devops",
-     "count": 75
+     "count": 76
     },
     {
      "phrase": "cve vulnerability",
-     "count": 74
+     "count": 75
     },
     {
      "phrase": "score cvss",
-     "count": 72
+     "count": 73
     },
     {
      "phrase": "euvd enisa",
-     "count": 72
+     "count": 73
     },
     {
      "phrase": "enisa europa",
-     "count": 72
+     "count": 73
     },
     {
      "phrase": "vulnerabi lity",
-     "count": 72
+     "count": 73
     },
     {
      "phrase": "infosec euvd",
-     "count": 72
+     "count": 73
     },
     {
      "phrase": "euvd cve",
-     "count": 72
+     "count": 73
     },
     {
      "phrase": "cvss exploit",
-     "count": 66
+     "count": 67
     },
     {
      "phrase": "patch tuesday",
-     "count": 61
+     "count": 62
     },
     {
      "phrase": "cve cve-2026",
-     "count": 55
+     "count": 56
     },
     {
      "phrase": "cve-2026 infosec",
-     "count": 55
+     "count": 56
     },
     {
      "phrase": "patch today",
-     "count": 53
+     "count": 54
+    },
+    {
+     "phrase": "cisa kev",
+     "count": 48
     },
     {
      "phrase": "product splunk",
@@ -1098,10 +1101,6 @@
     {
      "phrase": "vendor splunk",
      "count": 48
-    },
-    {
-     "phrase": "cisa kev",
-     "count": 47
     },
     {
      "phrase": "splunk updated",
@@ -1181,10 +1180,10 @@
       "date": "2026-12-16"
      },
      {
-      "text": "microsoft.com/en-us/security/b log/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/ Posted to @ ifin with some additional comments, in case you would like to discuss there: https:// ifin.network/t/microsoft-what- defenders-need-to-know-about-artex-the-agentic-ai-framework-threat-actors-abuse/1039 # artex # infosec # blueteamsec # blueteam",
-      "url": "https://infosec.exchange/@cxiao/117718507289384053",
-      "room": "infosec.exchange",
-      "date": "2026-12-02"
+      "text": "CVE-2026-85885 (CVSS 9.9): command injection in Microsoft M365 Copilot lets an authorized attacker escalate privileges over the network.",
+      "url": "https://mastodon.social/@hugovalters/117798155758297509",
+      "room": "mastodon.social",
+      "date": "2026-12-16"
      }
     ],
     "board": [
@@ -1239,7 +1238,7 @@
     ]
    },
    "brief": {},
-   "count": 575
+   "count": 583
   },
   "ocean": {
    "company": {
@@ -1417,10 +1416,10 @@
      "fit": 1,
      "angle": "",
      "who": "",
-     "total": 74,
-     "recent": 19,
+     "total": 77,
+     "recent": 22,
      "prior": 13,
-     "change": 46,
+     "change": 69,
      "weekly": [
       0,
       3,
@@ -1433,10 +1432,17 @@
       6,
       5,
       8,
-      10
+      13
      ],
-     "open": 38,
+     "open": 39,
      "open_examples": [
+      {
+       "title": "A real AWS-signed email passes SPF, DKIM, DMARC and ARC - and still pushes you to call a f",
+       "url": "https://mastodon.social/@threadlinqs/117796173318321681",
+       "room": "mastodon.social",
+       "date": "2026-12-16",
+       "replies": 0
+      },
       {
        "title": "From p=none to p=reject: A Safe Path to DMARC Enforcement A DMARC record at p=none watches",
        "url": "https://mastodon.social/@yhpdmarc/117787499097273214",
@@ -1450,13 +1456,6 @@
        "room": "mastodon.social",
        "date": "2026-12-14",
        "replies": 0
-      },
-      {
-       "title": "🚀 Read Your DMARC Reports with Python Turn compressed DMARC XML reports into actionable in",
-       "url": "https://mastodon.social/@anshupathak/117777237197659473",
-       "room": "mastodon.social",
-       "date": "2026-12-13",
-       "replies": 0
       }
      ],
      "rooms": [
@@ -1464,7 +1463,7 @@
       "infosec.exchange",
       "Hacker News"
      ],
-     "score": 28.1
+     "score": 30.1
     },
     {
      "key": "trusted_senders",
@@ -1472,10 +1471,10 @@
      "fit": 3,
      "angle": "Trusted infrastructure is the new attack path. A known sender or a real DocuSign link doesn't make an email safe.",
      "who": "Research team",
-     "total": 15,
-     "recent": 4,
+     "total": 17,
+     "recent": 6,
      "prior": 5,
-     "change": -20,
+     "change": 20,
      "weekly": [
       0,
       0,
@@ -1488,7 +1487,7 @@
       2,
       4,
       1,
-      1
+      3
      ],
      "open": 5,
      "open_examples": [
@@ -1519,7 +1518,7 @@
       "social.raytec.co",
       "infosec.exchange"
      ],
-     "score": 19.5
+     "score": 22.5
     },
     {
      "key": "account_takeover",
@@ -1788,13 +1787,13 @@
      "who": "Research team posts findings.",
      "norms": "Research and findings travel. Product posts don't.",
      "url": "https://infosec.exchange/",
-     "score": 17.3,
+     "score": 17.4,
      "why": [
       "+6 audience fit (3 of 3)",
-      "+10.3 34 relevant conversations there",
+      "+10.4 36 relevant conversations there",
       "+1 easy to join"
      ],
-     "hosted": 34,
+     "hosted": 36,
      "mentions": 0,
      "evidence": []
     },
@@ -2265,11 +2264,11 @@
    "phrases": [
     {
      "phrase": "source mastodon",
-     "count": 31
+     "count": 32
     },
     {
      "phrase": "utm source",
-     "count": 30
+     "count": 31
     },
     {
      "phrase": "mastodon utm",
@@ -2300,6 +2299,10 @@
      "count": 16
     },
     {
+     "phrase": "spf dkim",
+     "count": 15
+    },
+    {
      "phrase": "secure email",
      "count": 15
     },
@@ -2308,16 +2311,12 @@
      "count": 14
     },
     {
-     "phrase": "spf dkim",
-     "count": 13
-    },
-    {
      "phrase": "dkim dmarc",
-     "count": 10
+     "count": 12
     },
     {
      "phrase": "spf dmarc",
-     "count": 9
+     "count": 10
     },
     {
      "phrase": "active exploitation",
@@ -2336,6 +2335,38 @@
      "count": 7
     },
     {
+     "phrase": "detections iocs",
+     "count": 6
+    },
+    {
+     "phrase": "iocs full",
+     "count": 6
+    },
+    {
+     "phrase": "full analysis",
+     "count": 6
+    },
+    {
+     "phrase": "analysis iocs",
+     "count": 6
+    },
+    {
+     "phrase": "intel threadlinqs",
+     "count": 6
+    },
+    {
+     "phrase": "mastodon threatintel",
+     "count": 6
+    },
+    {
+     "phrase": "iocs https intel",
+     "count": 6
+    },
+    {
+     "phrase": "threadlinqs com threat",
+     "count": 6
+    },
+    {
      "phrase": "dmarc record",
      "count": 6
     },
@@ -2349,38 +2380,6 @@
     },
     {
      "phrase": "account takeover",
-     "count": 5
-    },
-    {
-     "phrase": "unauthenticated root",
-     "count": 5
-    },
-    {
-     "phrase": "root rce",
-     "count": 5
-    },
-    {
-     "phrase": "detections iocs",
-     "count": 5
-    },
-    {
-     "phrase": "iocs full",
-     "count": 5
-    },
-    {
-     "phrase": "full analysis",
-     "count": 5
-    },
-    {
-     "phrase": "analysis iocs",
-     "count": 5
-    },
-    {
-     "phrase": "intel threadlinqs",
-     "count": 5
-    },
-    {
-     "phrase": "mastodon threatintel",
      "count": 5
     }
    ],
@@ -2399,18 +2398,32 @@
       "date": "2026-12-16"
      }
     ],
-    "authentication": [
+    "trusted_senders": [
      {
-      "text": "From p=none to p=reject: A Safe Path to DMARC Enforcement A DMARC record at p=none watches but doesn't protect.",
-      "url": "https://mastodon.social/@yhpdmarc/117787499097273214",
+      "text": "Typos are no longer a phishing tell: AI lures and lookalike domains pass SPF, DKIM and DMARC.",
+      "url": "https://mastodon.social/@threadlinqs/117723029838342471",
       "room": "mastodon.social",
-      "date": "2026-12-15"
+      "date": "2026-12-03"
      },
      {
-      "text": "Here is a step-by-step path to p=reject that doesn't block your own email along the way.",
-      "url": "https://mastodon.social/@yhpdmarc/117787499097273214",
+      "text": "The platform delivers either credential phishing pages targeting banks, Microsoft 365, Google, QuickBooks, and DocuSign, or installers for legitimate remote-access tools like ScreenConnect that connect to attacker-controlled instances.",
+      "url": "https://social.raytec.co/@techbot/117716156931418442",
+      "room": "social.raytec.co",
+      "date": "2026-12-02"
+     }
+    ],
+    "authentication": [
+     {
+      "text": "A real AWS-signed email passes SPF, DKIM, DMARC and ARC - and still pushes you to call a fake PayPal line.",
+      "url": "https://mastodon.social/@threadlinqs/117796173318321681",
       "room": "mastodon.social",
-      "date": "2026-12-15"
+      "date": "2026-12-16"
+     },
+     {
+      "text": "For two months, phishing mail sent as GitHub, Cisco, Accenture and 98 other brands passed SPF, DMARC and ARC.",
+      "url": "https://infosec.exchange/@reput_io/117796380953361359",
+      "room": "infosec.exchange",
+      "date": "2026-12-16"
      }
     ],
     "bec": [
@@ -2439,20 +2452,6 @@
       "url": "https://infosec.exchange/@adrianhollister/117779803759236396",
       "room": "infosec.exchange",
       "date": "2026-12-13"
-     }
-    ],
-    "trusted_senders": [
-     {
-      "text": "Typos are no longer a phishing tell: AI lures and lookalike domains pass SPF, DKIM and DMARC.",
-      "url": "https://mastodon.social/@threadlinqs/117723029838342471",
-      "room": "mastodon.social",
-      "date": "2026-12-03"
-     },
-     {
-      "text": "The platform delivers either credential phishing pages targeting banks, Microsoft 365, Google, QuickBooks, and DocuSign, or installers for legitimate remote-access tools like ScreenConnect that connect to attacker-controlled instances.",
-      "url": "https://social.raytec.co/@techbot/117716156931418442",
-      "room": "social.raytec.co",
-      "date": "2026-12-02"
      }
     ],
     "false_positives": [
@@ -2513,7 +2512,7 @@
     ]
    },
    "brief": {},
-   "count": 144
+   "count": 149
   }
  },
  "conversations": [
@@ -2909,6 +2908,512 @@
       "+3 posted in the last 2 days"
      ],
      "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "3b63b4c554a8",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "🚨 EUVD-2026-158842 📊 Score: 6.9/10 (CVSS v3.1) 📦 Product: File Browser, File Browser, File Browser (+21 more) 🏢 Vendor: filebrowser 📅 Updated: 2026-12-16 📝 A vulnerability was identified in filebrowser File Browser up to 2.63.23. Impacted is the function detectSubtitles of the file files/file.go of the component Subtitle Detection. Such manipulation leads to inc... 🔗 https:// euvd.enisa.europa.eu/vulnerabi lity/EUVD-2026-158842 # cybersecurity # infosec # euvd # cve # vulnerability",
+   "url": "https://mastodon.social/@EUVD_Bot/117798010186467482",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization"
+     ],
+     "personas": [
+      "secops"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+2 buyer: Security engineer & SecOps",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "d549fb9291b2",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "Microsoft's December Patch Tuesday (Dec 8) fixed 1,329 vulnerabilities. Windows Update handles Microsoft's share. The browser, PDF reader or VPN client on the same machine may still be on an old, exploitable version. CVEPal's free computer check lists programs on your Windows, Mac or Linux computer with known or actively exploited flaws, and what to update first. No installs. https:// cvepal.com/computer # infosec # cybersecurity # CVE # patchtuesday",
+   "url": "https://mastodon.social/@cvepal2026/117796634015430582",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "7ba0dc9ffd23",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "Run account enumeration against Entra ID and the sign-in logs show… nothing. That blind spot became a paper. The Silent Oracle — how attackers confirm usernames and even valid passwords invisibly via ROPC + spoofed OAuth client IDs, a second Microsoft Graph vector, and the KQL detections a SOC can use. Free, CC BY 4.0: https:// thinkred.dev/papers/the-silent -oracle/ # EntraID # AzureAD # DFIR # DetectionEngineering # ThreatHunting # BlueTeam # InfoSec",
+   "url": "https://infosec.exchange/@thinkred/117796526964739704",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "trusted_senders"
+     ],
+     "personas": [
+      "secops"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "spoofed"
+     ],
+     "score": 12,
+     "why": [
+      "+6 core topic: Compromised vendors and trusted senders",
+      "+3 buyer: SOC & security engineer",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Research team",
+     "angle": "Trusted infrastructure is the new attack path. A known sender or a real DocuSign link doesn't make an email safe.",
+     "topic": "trusted_senders"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "e823948ee2bb",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "🔴 Patch today: CVE-2026-59822: BerriAI LiteLLM EPSS surge (+12pp) EPSS 14% (+12pp) · CVSS 8.8 · Exploit probability jumped to 14% (+12pp since 2026-12-02). Patch guide: https:// ruinmyweekend.com/cve/CVE-2026 -59822/ # InfoSec # CyberSecurity # CVE # LiteLLM # ThreatIntel # BlueTeam # DevOps",
+   "url": "https://infosec.exchange/@ruinmyweekend/117795902214249603",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "epss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "caeee8e4f964",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "An IIS hardening checklist for 2026: confirm the December patches, rotate machine keys, tighten request filtering, isolate app pools, drop old TLS and keep HTTPERR logs. https:// errorbudget.io/articles/iis-ha rdening-checklist Get a phone call when your firewall or VPN is exploited: https:// errorbudget.io/exploited # infosec # sysadmin # blueteam",
+   "url": "https://infosec.exchange/@errorbudget/117795667209974060",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [
+      "it"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch"
+     ],
+     "score": 11,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+2 buyer: IT & infrastructure",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Sales engineer",
+     "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
+     "topic": "remediation"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "4a2b7030695c",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "ONLYOFFICE Workspace 12.8 and earlier on Linux: unauthenticated command execution via a login page, now in CISA KEV. Upgrade to 12.9.0 and check for signs of compromise. https:// errorbudget.io/fixes/cve-2026- 142119-onlyoffice-workspace-viewstate-rce Free weekly digest of exploited bugs: https:// errorbudget.io/newsletter # infosec # blueteam # patchmanagement",
+   "url": "https://infosec.exchange/@errorbudget/117795664686792233",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "kev",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "a77998a1b91d",
+   "source": "Mastodon",
+   "room": "cyberplace.social",
+   "title": "",
+   "text": "VMware vCenter, CVE-2026-123903 (CVSS 9.8): bypass di autenticazione nel Directory Service (vmdir), da rete e senza credenziali. In KEV dal 15/12 (FCEB 18/12): sfruttata. Patch dal 24/11, nessun workaround. Fix: vCenter 8.0 U3m, 9.0.2, 9.1.2 (7.0 solo con supporto esteso). In un caso riportato (Hive Pro, via THN) rubate le chiavi di firma SAML: dopo l'update cerca admin SSO anomali e ruota il certificato. Limita l'accesso a vCenter. https:// github.com/vmware/vcf-security -and-compliance-guidelines/blob/main/security-advisories/vmsa-2026-0011/README.md # vmware # BlueTeam",
+   "url": "https://cyberplace.social/@trinacriatech/117794989973055946",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "cvss",
+      "kev",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "67b5635548de",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "A real AWS-signed email passes SPF, DKIM, DMARC and ARC - and still pushes you to call a fake PayPal line. 9 detections, 55 IOCs. Full analysis + IOCs: https:// intel.threadlinqs.com/threat/T L-2026-8526?utm_source=mastodon # ThreatIntel # AWS # CloudWatch # Phishing",
+   "url": "https://mastodon.social/@threadlinqs/117796173318321681",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "authentication"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": true,
+     "shopping": false,
+     "evidence": [
+      "dkim",
+      "dmarc",
+      "spf"
+     ],
+     "score": 6,
+     "why": [
+      "+1 listen-only topic: DMARC, SPF and DKIM setup",
+      "+2 asking for help",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "",
+     "angle": "",
+     "topic": "authentication"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "3da8761902c0",
+   "source": "Mastodon",
+   "room": "welley.social",
+   "title": "",
+   "text": "Show HN: I made a Gmail extension that finds out the person behind an email chromewebstore.google.com · 79 points · 2 comments · HN thread TL;DR A security engineer released MailAccess, a Chrome extension for Gmail that checks the sender of an email for spoofing and red flags (lookalike domains, new domains, reply-to mismatches) and offers a paid-tier lookup of the person behind the address. The page says messages stay in the browser and only the sender address is checked. The Show HN post got 79 points and two comments, both skeptical about identifying people from an email address. MailAccess adds a badge next to the sender in Gmail showing Checks passed, Be careful, or a count of red flags, with reasons explained in plain language. Sender checks include a display name claiming to be a company sent from another domain, lookalike domains, domains registered only days ago, reply-to mismatches, throwaway addresses, and whether the domain confirmed the email. Find out runs a person lookup that proposes a likely name, the reasoning, and whether the person fits the email; shared addresses like billing@ are labelled as shared rather than people. The page says the subject, body, attachmen",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01m9zpg1c8e01v8t95thhsmfw4",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "trusted_senders"
+     ],
+     "personas": [
+      "secops"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "lookalike domain"
+     ],
+     "score": 12,
+     "why": [
+      "+6 core topic: Compromised vendors and trusted senders",
+      "+3 buyer: SOC & security engineer",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "today",
+     "who": "Research team",
+     "angle": "Trusted infrastructure is the new attack path. A known sender or a real DocuSign link doesn't make an email safe.",
+     "topic": "trusted_senders"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "9741205be3f2",
+   "source": "Mastodon",
+   "room": "infosec.exchange",
+   "title": "",
+   "text": "For two months, phishing mail sent as GitHub, Cisco, Accenture and 98 other brands passed SPF, DMARC and ARC. Nobody breached the brands: attackers chained four Microsoft 365 features from a free tenant, and the mail left through Microsoft's own outbound servers. Guardio's write-up is excellent. Reputation Radar #24: https://www. reput.io/blog/reputation-radar -24 # ThreatIntel # EmailSecurity # DMARC",
+   "url": "https://infosec.exchange/@reput_io/117796380953361359",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 1,
+   "found": "2026-12-16",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "authentication"
+     ],
+     "personas": [
+      "email_admin"
+     ],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "dmarc",
+      "spf"
+     ],
+     "score": 7,
+     "why": [
+      "+1 listen-only topic: DMARC, SPF and DKIM setup",
+      "+3 buyer: Email & M365 admin",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "",
+     "angle": "",
+     "topic": "authentication"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "6dcc961afa0f",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "We set up SPF, DKIM, DMARC and anti-phishing on your domain so your mail arrives and impostors can't send as you. kawigraphics.com # EmailSecurity # Phishing # Kawigraphics",
+   "url": "https://mastodon.social/@kawigraphics/117794933221974596",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "ocean": {
+     "topics": [
+      "authentication"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "dkim",
+      "dmarc",
+      "spf"
+     ],
+     "score": 4,
+     "why": [
+      "+1 listen-only topic: DMARC, SPF and DKIM setup",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
+     "who": "",
+     "angle": "",
+     "topic": "authentication"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "64532cb9ad26",
+   "source": "Mastodon",
+   "room": "mastodon.social",
+   "title": "",
+   "text": "CVE-2026-85885 (CVSS 9.9): command injection in Microsoft M365 Copilot lets an authorized attacker escalate privileges over the network. Patch still under review, so restrict Copilot access and patch the moment it ships. # CVE # infosec https://www. valtersit.com/cve/CVE-2026-858 85/",
+   "url": "https://mastodon.social/@hugovalters/117798155758297509",
+   "date": "2026-12-16",
+   "kind": "post",
+   "replies": 0,
+   "found": "2026-12-16",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "prioritization",
+      "remediation",
+      "ai_security"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "copilot",
+      "cvss",
+      "patch"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Too many findings to prioritize",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "worth",
+     "who": "Sales engineer",
+     "angle": "Rank findings by whether an attacker could actually use them in this environment, including whether existing controls already block the path.",
+     "topic": "prioritization"
+    }
+   },
+   "rooms": []
+  },
+  {
+   "id": "0f98db61b268",
+   "source": "Press",
+   "room": "Cybersecurity Insiders",
+   "title": "Furl Adds Windows OS Patching to AI Remediation Platform to Accelerate Vulnerability Management",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMDRXMThfOE90aWhEU0ZYNUpzSTVwdWlKSHBoa2cxaHJBZzJOczlNNEQ5X09KbFpFSnRuSjFXRjdCWGhpM2RUOVJWU3NCU0YtNXFPTEdTMUx0VHgwRkRkUnROUjgtV1dvalFQc2xXQ1JVb2VtSGJXSm5NLXBlOUcyMjEyLU1MSFRtTTdiRDdCcVAybzNZYlBkcjhpMEJhVjQxSEZpY0Z6T0lTamtUNkhtckh1SGpfTVJjdzZLWFpUYzN3UnN0dDBIeTViSmNwYWts?oc=5",
+   "date": "2026-12-16",
+   "kind": "article",
+   "replies": null,
+   "found": "2026-12-16",
+   "lens": {
+    "nagomi": {
+     "topics": [
+      "remediation"
+     ],
+     "personas": [],
+     "mentions": false,
+     "asking": false,
+     "shopping": false,
+     "evidence": [
+      "patch",
+      "patching",
+      "remediation"
+     ],
+     "score": 9,
+     "why": [
+      "+6 core topic: Getting fixes owned and done",
+      "+3 posted in the last 2 days"
+     ],
+     "band": "listen",
      "who": "Sales engineer",
      "angle": "Findings don't reduce risk. Fixes do. Route each fix to the owner with the context they need to act.",
      "topic": "remediation"
